@@ -1,0 +1,3740 @@
+{
+  "source": "https://docs.google.com/spreadsheets/d/1hStBWYWoJZg4-qg0QfqdlsBmUxuUeO6nav7Nk0knXFQ/edit",
+  "retrievedAt": "2026-09-27",
+  "interpretation": "Numeric entries replace standard values; blanks and N/A retain standard values. Startup group headings apply, except explicit per-move frame labels. General Guardbreaks note adds Stopping. No Property clears properties. Non-numeric changes remain source notes. Sword data is not supplied.",
+  "moves": [
+    {
+      "name": "360 Tornado Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "damage": 180,
+      "staminaDamage": 85,
+      "plus": {
+        "row": 133,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Ankle Stamp",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "thrust",
+      "frames": {
+        "startup": 11,
+        "advantage": {
+          "hit": 5,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 29,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Axe Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 128,
+        "notes": [
+          "Mid Thrust. Earlier feint point."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Back Fist",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 11,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 105,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Back Hop Wrist",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 26,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Back Tripped Kick",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 85,
+      "plus": {
+        "row": 42,
+        "notes": [
+          "No Propery. Medium"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Back Turn Wrist",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 24,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Back Ura",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 50,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Backfall Strike",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "lands": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 2
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "height": "mid",
+      "plus": {
+        "row": 45,
+        "notes": [
+          "Medium.",
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Bending Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 9,
+          "guard": 8
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "plus": {
+        "row": 103,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Blink Punch",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 21,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Body Blow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 8,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "strafe"
+      ],
+      "plus": {
+        "row": 106,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Bounce Knee",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 130,
+      "plus": {
+        "row": 96,
+        "notes": [
+          "No Property",
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Calbot",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 4,
+          "guard": 1
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 55,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Charged Haymaker",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "charge"
+      ],
+      "damage": 145,
+      "plus": {
+        "row": 143,
+        "notes": [
+          "High Horizontal"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Chin Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 44,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Cleaver Blow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 92,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Collar Chop",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 151,
+        "notes": [
+          "Less pushback",
+          "Mid Thrust ",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Cross Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 6
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 75,
+      "plus": {
+        "row": 67,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Crouching Elbow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 90,
+      "plus": {
+        "row": 34,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Crushing Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 9,
+          "guard": 7
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 90,
+      "plus": {
+        "row": 95,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Curled Up Uppercut",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 83,
+        "notes": [
+          "Mid thrust"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Direct Punch",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 20,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Donkey Slap",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "damage": 95,
+      "plus": {
+        "row": 79,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Double Fist Stretch",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 5
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "damage": 90,
+      "staminaDamage": 40,
+      "plus": {
+        "row": 81,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Double Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "damage": 95,
+      "plus": {
+        "row": 78,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Double Spike Kick",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "damage": 85,
+      "plus": {
+        "row": 74,
+        "notes": [
+          "Medium.",
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Double Wata",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "plus": {
+        "row": 71,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Drunk Crane",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 85,
+      "plus": {
+        "row": 39,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Drunk Stomp",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 6
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 75,
+      "plus": {
+        "row": 69,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Drunken Paw",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 180,
+      "staminaDamage": 85,
+      "plus": {
+        "row": 136,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Drunken Smash",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 13,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 126,
+        "notes": [
+          "Mid thrust"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Dwit Chagi",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 8,
+          "guard": 7
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 80,
+      "plus": {
+        "row": 84,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Elbow Stumble",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 54,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Eye Poke",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 8,
+          "guard": 7
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 80,
+      "plus": {
+        "row": 90,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Face Backfist",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 107,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Falcon Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 13,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "damage": 190,
+      "staminaDamage": 95,
+      "plus": {
+        "row": 141,
+        "notes": [
+          "No Property",
+          "Mid Thrust. Later Feint Point. Less Pushback."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Fast Back Fist",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 23,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Fast Cross",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 37,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Fast Elbow",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 25,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Fast Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 76,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Fencing Punch",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 57,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Foot Slap",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 85,
+      "plus": {
+        "row": 56,
+        "notes": [
+          "No Property. Medium."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Front Kick",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 123,
+        "notes": [
+          "Reduce on-hit knockback.",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Front Sweep",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "damage": 95,
+      "plus": {
+        "row": 85,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Furious Uppercut",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "charge"
+      ],
+      "damage": 145,
+      "plus": {
+        "row": 142,
+        "notes": [
+          "Mid Thrust. Less Pushback."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Grab Punch",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "damage": 140,
+      "plus": {
+        "row": 138,
+        "notes": [
+          "Mid Thrust"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Gut Punch",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 80,
+      "plus": {
+        "row": 46,
+        "notes": [
+          "Medium."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Guts Punch",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 127,
+        "notes": [
+          "Earlier feint point. Less pushback."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Hadrunken",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "both",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "charge"
+      ],
+      "damage": 120,
+      "plus": {
+        "row": 137,
+        "notes": [
+          "Mid Thrust. Reduce on-hit knockback."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Hammer Kick",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 122,
+        "notes": [
+          "Mid thrust",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Handstand Kick",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 95,
+      "plus": {
+        "row": 87,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Heel to Knee",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "thrust",
+      "frames": {
+        "startup": 11,
+        "advantage": {
+          "hit": 5,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 31,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Hook",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "side": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 38,
+        "notes": [
+          "Mark/balance as 13f"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Horse Kick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 13,
+          "guard": 8
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 105,
+      "plus": {
+        "row": 148,
+        "notes": [
+          "Earlier feint point."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Illusion Twist Kick",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 150,
+      "staminaDamage": 70,
+      "plus": {
+        "row": 113,
+        "notes": [
+          "No Property",
+          "Mid Thrust"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Inside Kick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 36,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Jab Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 18,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Jackhammer Punch",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 5
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "plus": {
+        "row": 108,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Jar Bash",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 70,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Jump Out Elbow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 13
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 135,
+        "notes": [
+          "Remove Jump",
+          "Mid thrust",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Jumped Light Kick",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 11,
+        "advantage": {
+          "hit": 5,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "damage": 75,
+      "plus": {
+        "row": 28,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Jumped Spin kick",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "damage": 215,
+      "staminaDamage": 95,
+      "plus": {
+        "row": 145,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Jumping Risekick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 120,
+      "staminaDamage": 45,
+      "plus": {
+        "row": 93,
+        "notes": [
+          "No Property",
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Knee Strike",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 125,
+        "notes": [
+          "Remove Jump",
+          "Mid thrust. Earlier feint point.",
+          "Do something to make it confirm twelve XD",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Knife Hand Strike",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 22,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Leg Breaker",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 11,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 111,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Light Sidekick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 45,
+      "plus": {
+        "row": 80,
+        "notes": [
+          "Label as 15f."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Liver Knee",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 8,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 97,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Low Backfist",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 47,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Low Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 66,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Low Spin Heel",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "duck"
+      ],
+      "plus": {
+        "row": 116,
+        "notes": [
+          "Keep Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Mawashi",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 10,
+        "advantage": {
+          "hit": 3,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 19,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Meia Lua",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "duck"
+      ],
+      "plus": {
+        "row": 110,
+        "notes": [
+          "Keep Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Mill Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "side": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      },
+      "modifiers": [
+        "double"
+      ],
+      "damage": 80,
+      "staminaDamage": 43.8,
+      "plus": {
+        "row": 72,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "One Inch Punch",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 150,
+        "notes": [
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Outward Kick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 49,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Parry & Strike",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "side": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 85,
+      "plus": {
+        "row": 59,
+        "notes": [
+          "Medium.",
+          "Remove Parry. Mid thrust."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Plexus Elbow",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 124,
+        "notes": [
+          "Earlier feint point.",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Power Mawashi",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 80,
+      "plus": {
+        "row": 119,
+        "notes": [
+          "Earlier feint"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Pulmonary Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 9,
+          "guard": 8
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 105,
+      "staminaDamage": 78,
+      "plus": {
+        "row": 102,
+        "notes": [
+          "Less Pushback"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Pushed Back Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 118,
+        "notes": [
+          "Mid thrust.",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Pushed Elbow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "side": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 75,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Rabbit Punch",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "damage": 100,
+      "plus": {
+        "row": 40,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Reaching Maegeri",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 62,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Reaching Mawashi",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 88,
+        "notes": [
+          "High horizontal. Adjust feint point to be later."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Rising Kick",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 86,
+        "notes": [
+          "Mid thrust"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Roll Back Fist",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 120,
+      "plus": {
+        "row": 94,
+        "notes": [
+          "No Property",
+          "High horizontal."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Roll Punch",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "duck"
+      ],
+      "damage": 100,
+      "plus": {
+        "row": 101,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Roll Uppercut",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "duck"
+      ],
+      "plus": {
+        "row": 120,
+        "notes": [
+          "Keep Property",
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Run-up Strike",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_LEFT",
+          "FRONT_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 12,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 134,
+        "notes": [
+          "Reduce feint backwards movement."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Scissor Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 8,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "damage": 130,
+      "staminaDamage": 50,
+      "plus": {
+        "row": 98,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Side Kick",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 104,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Slap Kick",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 150,
+      "staminaDamage": 60,
+      "plus": {
+        "row": 115,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Soto-uke",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 41,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Spin Back Fist",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 60,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Spin Elbow",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 11,
+        "advantage": {
+          "hit": 5,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 32,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Spinning Flute Swing",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 85,
+      "plus": {
+        "row": 131,
+        "notes": [
+          "Reduce on-hit knockback."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Spinning High Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 14,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 140,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Spinning Wide Hook",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 147,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Spiral Back Punch",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 6
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 112,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Spiral Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      },
+      "modifiers": [
+        "break",
+        "stop"
+      ],
+      "plus": {
+        "row": 152,
+        "notes": [
+          "Earlier Feint Point",
+          "Guard breaks gain stopping properties but do not break Kahlt absorb (general spreadsheet note)."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Straight Punch",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 53,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Stretch Out Hook",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 43,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Surging Palm",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "damage": 180,
+      "staminaDamage": 90,
+      "plus": {
+        "row": 129,
+        "notes": [
+          "No Property",
+          "Less push back"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Switch Kick",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "low",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 58,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Temple Knock",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 51,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Tetsuzanko",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 9,
+          "guard": 0
+        }
+      },
+      "modifiers": [
+        "strafe"
+      ],
+      "plus": {
+        "row": 114,
+        "notes": [
+          "Keep Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Tripped Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_LEFT",
+          "FRONT_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 85,
+      "plus": {
+        "row": 73,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Twist Back Kick",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 89,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Twist Parry Strike",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "damage": 180,
+      "staminaDamage": 80,
+      "plus": {
+        "row": 130,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Underknee kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 63,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Upper Backfist",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 64,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Upper Elbow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 105,
+      "plus": {
+        "row": 146,
+        "notes": [
+          "Mid Thrust"
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Uraken",
+      "style": "faejin",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_LEFT",
+          "BACK_LEFT": "BACK_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 48,
+        "notes": [
+          "Mid thrust."
+        ],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Uramawashi",
+      "style": "windfall",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_LEFT",
+          "BACK_LEFT": "FRONT_RIGHT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "horizontal",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 61,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Wallop Blow",
+      "style": "kahlt",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "BACK_RIGHT",
+          "BACK_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 77,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Whirlwind Double Punch",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "BACK_RIGHT": "FRONT_RIGHT",
+          "BACK_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      },
+      "modifiers": [],
+      "staminaDamage": 45,
+      "plus": {
+        "row": 99,
+        "notes": [
+          "No Property"
+        ],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Winged Back Kick",
+      "style": "forsaken",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "mid",
+      "type": "thrust",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 6
+        }
+      },
+      "modifiers": [
+        "stop"
+      ],
+      "damage": 75,
+      "plus": {
+        "row": 68,
+        "notes": [],
+        "inheritedAdvantages": [
+          "hit",
+          "guard"
+        ]
+      }
+    },
+    {
+      "name": "Wobble Low Kick",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "BACK_RIGHT",
+          "FRONT_LEFT": "BACK_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "same",
+      "height": "low",
+      "type": "horizontal",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 3
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 35,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    },
+    {
+      "name": "Wrist Jab",
+      "style": "stagger",
+      "stance": {
+        "barehands": {
+          "FRONT_RIGHT": "FRONT_RIGHT",
+          "FRONT_LEFT": "FRONT_LEFT"
+        },
+        "sword": false
+      },
+      "hits": "diff",
+      "height": "high",
+      "type": "thrust",
+      "frames": {
+        "startup": 11,
+        "advantage": {
+          "hit": 5,
+          "guard": 0
+        }
+      },
+      "modifiers": [],
+      "plus": {
+        "row": 30,
+        "notes": [],
+        "inheritedAdvantages": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,2186 @@
+{
+  "source": {
+    "kind": "owner-supplied in-game video",
+    "filename": "Tue,Oct,13,2026,16-27.mp4",
+    "suppliedBy": "Coovlen",
+    "suppliedOn": "2026-10-13",
+    "durationSeconds": 72.192,
+    "sha256": "1514936de3dca46c7764d90b6cf977fc3638f858db9f8c6226c902c705b7b81b"
+  },
+  "scope": "All 114 currently selectable Plus bare-hand moves. Sword moves and the nine unavailable legacy bare-hand moves are not displayed in this video.",
+  "verification": "Each named stats panel was visually checked against extracted video frames, with OCR used as a cross-check. Timestamps point to the reviewed frame.",
+  "interpretation": [
+    "Video values take precedence over earlier spreadsheet and owner corrections for the fields supplied here.",
+    "Damage is the value shown for the character in this recording, not a normalized base-damage measurement.",
+    "Impact on guard maps to staminaDamage; Adv. on guard maps to frames.advantage.guard.",
+    "Stance transitions, hit sides, styles and special properties are retained from the existing records; they are not inferred from these numeric stats panels."
+  ],
+  "moves": [
+    {
+      "id": 56,
+      "name": "Inside Kick",
+      "displayedName": "Inside Kick",
+      "timestampSeconds": 8.2,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 87.4,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 61,
+      "name": "Jumped Light Kick",
+      "displayedName": "Jumped Light Kick",
+      "timestampSeconds": 2.4,
+      "range": 1.8,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 74.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ankle Stamp",
+      "displayedName": "Ankle Stamp",
+      "timestampSeconds": 4.0,
+      "range": 2.5,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 78.8,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 19,
+      "name": "Crouching Elbow",
+      "displayedName": "Crouching Elbow",
+      "timestampSeconds": 4.8,
+      "range": 1.8,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 81.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 119,
+      "name": "Wobble Low Kick",
+      "displayedName": "Wobble Low Kick",
+      "timestampSeconds": 5.6,
+      "range": 1.8,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 81.9,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 33,
+      "name": "Elbow Stumble",
+      "displayedName": "Elbow Stumble",
+      "timestampSeconds": 6.4,
+      "range": 2.3,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 94.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 102,
+      "name": "Straight Punch",
+      "displayedName": "Straight Punch",
+      "timestampSeconds": 7.0,
+      "range": 1.8,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 92.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 38,
+      "name": "Fast Cross",
+      "displayedName": "Fast Cross",
+      "timestampSeconds": 7.8,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 83.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 70,
+      "name": "Low Kick",
+      "displayedName": "Low Kick",
+      "timestampSeconds": 9.0,
+      "range": 2.1,
+      "staminaCost": 14.3,
+      "staminaDamage": 35,
+      "damage": 105.2,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 18,
+      "name": "Cross Punch",
+      "displayedName": "Cross Punch",
+      "timestampSeconds": 9.8,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 82.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 118,
+      "name": "Winged Back Kick",
+      "displayedName": "Winged Back Kick",
+      "timestampSeconds": 10.4,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 82.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 29,
+      "name": "Drunk Stomp",
+      "displayedName": "Drunk Stomp",
+      "timestampSeconds": 11.2,
+      "range": 2.6,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 84.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 32,
+      "name": "Dwit Chagi",
+      "displayedName": "Dwit Chagi",
+      "timestampSeconds": 12.0,
+      "range": 2.9,
+      "staminaCost": 15.2,
+      "staminaDamage": 55,
+      "damage": 83.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 21,
+      "name": "Curled Up Uppercut",
+      "displayedName": "Curled Up Uppercut",
+      "timestampSeconds": 12.6,
+      "range": 1.9,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 113.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 27,
+      "name": "Double Wata",
+      "displayedName": "Double Wata",
+      "timestampSeconds": 13.2,
+      "range": 2.1,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 101.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 59,
+      "name": "Jar Bash",
+      "displayedName": "Jar Bash",
+      "timestampSeconds": 14.0,
+      "range": 2.6,
+      "staminaCost": 14.3,
+      "staminaDamage": 35,
+      "damage": 93.9,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 44,
+      "name": "Front Sweep",
+      "displayedName": "Front Sweep",
+      "timestampSeconds": 14.6,
+      "range": 2.3,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 105.7,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 16,
+      "name": "Cleaver Blow",
+      "displayedName": "Cleaver Blow",
+      "timestampSeconds": 15.2,
+      "range": 2,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 119,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 63,
+      "name": "Jumping Risekick",
+      "displayedName": "Jumping Risekick",
+      "timestampSeconds": 16.0,
+      "range": 2.7,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 127.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 88,
+      "name": "Roll Punch",
+      "displayedName": "Roll Punch",
+      "timestampSeconds": 16.6,
+      "range": 2.2,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 144.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 80,
+      "name": "Pulmonary Palm",
+      "displayedName": "Pulmonary Palm",
+      "timestampSeconds": 17.2,
+      "range": 2.9,
+      "staminaCost": 16.9,
+      "staminaDamage": 80,
+      "damage": 104.3,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 7,
+          "guard": 7
+        }
+      }
+    },
+    {
+      "id": 9,
+      "name": "Bending Palm",
+      "displayedName": "Bending Palm",
+      "timestampSeconds": 17.8,
+      "range": 2.1,
+      "staminaCost": 16.9,
+      "staminaDamage": 80,
+      "damage": 114.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 7,
+          "guard": 7
+        }
+      }
+    },
+    {
+      "id": 73,
+      "name": "Meia Lua",
+      "displayedName": "MeiaLua",
+      "timestampSeconds": 18.6,
+      "range": 1.9,
+      "staminaCost": 17.8,
+      "staminaDamage": 65,
+      "damage": 153.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 66,
+      "name": "Leg Breaker",
+      "displayedName": "Leg Breaker",
+      "timestampSeconds": 19.2,
+      "range": 3.1,
+      "staminaCost": 17.8,
+      "staminaDamage": 60,
+      "damage": 151.5,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 100,
+      "name": "Spiral Back Punch",
+      "displayedName": "Spiral Back Punch",
+      "timestampSeconds": 19.8,
+      "range": 2.8,
+      "staminaCost": 17.8,
+      "staminaDamage": 60,
+      "damage": 135.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 50,
+      "name": "Hammer Kick",
+      "displayedName": "Hammer Kick",
+      "timestampSeconds": 20.6,
+      "range": 1.9,
+      "staminaCost": 19.5,
+      "staminaDamage": 140,
+      "damage": 144.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      }
+    },
+    {
+      "id": 0,
+      "name": "360 Tornado Kick",
+      "displayedName": "360 Tornado Kick",
+      "timestampSeconds": 21.2,
+      "range": 2.2,
+      "staminaCost": 20.4,
+      "staminaDamage": 95,
+      "damage": 192.9,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 90,
+      "name": "Run-up Strike",
+      "displayedName": "Run-up Strike",
+      "timestampSeconds": 21.8,
+      "range": 2.5,
+      "staminaCost": 20.4,
+      "staminaDamage": 95,
+      "damage": 199.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 12,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 98,
+      "name": "Spinning High Kick",
+      "displayedName": "Spinning High Kick",
+      "timestampSeconds": 22.4,
+      "range": 2.2,
+      "staminaCost": 21.3,
+      "staminaDamage": 100,
+      "damage": 223.2,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 14,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 36,
+      "name": "Falcon Punch",
+      "displayedName": "Falcon Punch",
+      "timestampSeconds": 23.0,
+      "range": 3.1,
+      "staminaCost": 21.3,
+      "staminaDamage": 100,
+      "damage": 203.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 13,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 45,
+      "name": "Furious Uppercut",
+      "displayedName": "Furious Uppercut",
+      "timestampSeconds": 23.6,
+      "range": 2.4,
+      "staminaCost": 21.3,
+      "staminaDamage": 75,
+      "damage": 146,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 9,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 75,
+      "name": "One Inch Punch",
+      "displayedName": "One Inch Punch",
+      "timestampSeconds": 24.4,
+      "range": 2.3,
+      "staminaCost": 23,
+      "staminaDamage": 170,
+      "damage": 173.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      }
+    },
+    {
+      "id": 28,
+      "name": "Drunk Crane",
+      "displayedName": "Drunk Crane",
+      "timestampSeconds": 25.0,
+      "range": 2.2,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 72.5,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 120,
+      "name": "Wrist Jab",
+      "displayedName": "Wrist Jab",
+      "timestampSeconds": 25.6,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 85.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 83,
+      "name": "Rabbit Punch",
+      "displayedName": "Rabbit Punch",
+      "timestampSeconds": 26.2,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 87.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 53,
+      "name": "Hook",
+      "displayedName": "Hook",
+      "timestampSeconds": 26.8,
+      "range": 1.9,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 93.1,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 13,
+      "name": "Calbot",
+      "displayedName": "Calbot",
+      "timestampSeconds": 27.4,
+      "range": 1.7,
+      "staminaCost": 10,
+      "staminaDamage": 4,
+      "damage": 15,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 4,
+          "guard": 1
+        }
+      }
+    },
+    {
+      "id": 42,
+      "name": "Foot Slap",
+      "displayedName": "Foot Slap",
+      "timestampSeconds": 28.0,
+      "range": 2.2,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 91.7,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 41,
+      "name": "Fencing Punch",
+      "displayedName": "Fencing Punch",
+      "timestampSeconds": 28.6,
+      "range": 2.2,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 90.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 105,
+      "name": "Switch Kick",
+      "displayedName": "Switch Kick",
+      "timestampSeconds": 29.2,
+      "range": 2.5,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 94,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 74,
+      "name": "Mill Punch",
+      "displayedName": "Mill Punch",
+      "timestampSeconds": 29.8,
+      "range": 2.9,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 93.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 108,
+      "name": "Tripped Kick",
+      "displayedName": "Tripped Kick",
+      "timestampSeconds": 30.4,
+      "range": 2.4,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 102.7,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 26,
+      "name": "Double Spike Kick",
+      "displayedName": "Double Spike Kick",
+      "timestampSeconds": 30.8,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 92.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 86,
+      "name": "Rising Kick",
+      "displayedName": "Rising Kick",
+      "timestampSeconds": 31.4,
+      "range": 2.3,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 110.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 51,
+      "name": "Handstand Kick",
+      "displayedName": "Handstand Kick",
+      "timestampSeconds": 32.0,
+      "range": 2.2,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 114.5,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 85,
+      "name": "Reaching Mawashi",
+      "displayedName": "Reaching Mawashi",
+      "timestampSeconds": 32.6,
+      "range": 2.6,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 108.9,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 198,
+      "name": "Driving Palm",
+      "displayedName": "Driving Palm",
+      "timestampSeconds": 33.0,
+      "range": 2.3,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 84.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 7
+        }
+      }
+    },
+    {
+      "id": 87,
+      "name": "Roll Back Fist",
+      "displayedName": "Roll Back Fist",
+      "timestampSeconds": 33.6,
+      "range": 2,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 127.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 20,
+      "name": "Crushing Palm",
+      "displayedName": "Crushing Palm",
+      "timestampSeconds": 34.2,
+      "range": 3.6,
+      "staminaCost": 16,
+      "staminaDamage": 65,
+      "damage": 105.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 7,
+          "guard": 7
+        }
+      }
+    },
+    {
+      "id": 12,
+      "name": "Bounce Knee",
+      "displayedName": "Bounce Knee",
+      "timestampSeconds": 34.8,
+      "range": 1.8,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 138.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 92,
+      "name": "Side Kick",
+      "displayedName": "Side Kick",
+      "timestampSeconds": 35.2,
+      "range": 2.3,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 146.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 3,
+      "name": "Back Fist",
+      "displayedName": "Back Fist",
+      "timestampSeconds": 35.8,
+      "range": 2.4,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 146.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 11,
+      "name": "Body Blow",
+      "displayedName": "Body Blow",
+      "timestampSeconds": 36.4,
+      "range": 2.1,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 144.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 43,
+      "name": "Front Kick",
+      "displayedName": "Front Kick",
+      "timestampSeconds": 36.8,
+      "range": 2.3,
+      "staminaCost": 19.5,
+      "staminaDamage": 125,
+      "damage": 127.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      }
+    },
+    {
+      "id": 78,
+      "name": "Plexus Elbow",
+      "displayedName": "Plexus Elbow",
+      "timestampSeconds": 37.4,
+      "range": 2.3,
+      "staminaCost": 19.5,
+      "staminaDamage": 130,
+      "damage": 134.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      }
+    },
+    {
+      "id": 60,
+      "name": "Jump Out Elbow",
+      "displayedName": "Jump Out Elbow",
+      "timestampSeconds": 38.0,
+      "range": 2.7,
+      "staminaCost": 20.4,
+      "staminaDamage": 135,
+      "damage": 140.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 13
+        }
+      }
+    },
+    {
+      "id": 30,
+      "name": "Drunken Paw",
+      "displayedName": "Drunken Paw",
+      "timestampSeconds": 38.6,
+      "range": 2.9,
+      "staminaCost": 20.4,
+      "staminaDamage": 95,
+      "damage": 193.9,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 49,
+      "name": "Hadrunken",
+      "displayedName": "Hadrunken",
+      "timestampSeconds": 39.2,
+      "range": 3.4,
+      "staminaCost": 20.4,
+      "staminaDamage": 65,
+      "damage": 131.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 9,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 14,
+      "name": "Charged Haymaker",
+      "displayedName": "Charged Haymaker",
+      "timestampSeconds": 39.6,
+      "range": 2,
+      "staminaCost": 21.3,
+      "staminaDamage": 75,
+      "damage": 147,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 9,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 94,
+      "name": "Soto-uke",
+      "displayedName": "Soto-uke",
+      "timestampSeconds": 40.2,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 89.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 5,
+      "name": "Back Tripped Kick",
+      "displayedName": "Back Tripped Kick",
+      "timestampSeconds": 40.8,
+      "range": 1.8,
+      "staminaCost": 15.1,
+      "staminaDamage": 20,
+      "damage": 80.7,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 103,
+      "name": "Stretch Out Hook",
+      "displayedName": "Stretch Out Hook",
+      "timestampSeconds": 41.2,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 83.7,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 15,
+      "name": "Chin Palm",
+      "displayedName": "Chin Palm",
+      "timestampSeconds": 41.8,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 81.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 8,
+      "name": "Backfall Strike",
+      "displayedName": "Backfall Strike",
+      "timestampSeconds": 42.4,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 30,
+      "damage": 88,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 47,
+      "name": "Gut Punch",
+      "displayedName": "Gut Punch",
+      "timestampSeconds": 43.0,
+      "range": 2.5,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 72.5,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 69,
+      "name": "Low Backfist",
+      "displayedName": "Low Backfist",
+      "timestampSeconds": 43.4,
+      "range": 1.8,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 71.7,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 114,
+      "name": "Uraken",
+      "displayedName": "Uraken",
+      "timestampSeconds": 44.0,
+      "range": 1.7,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 82.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 52,
+      "name": "Heel to Knee",
+      "displayedName": "Heel to Knee",
+      "timestampSeconds": 44.6,
+      "range": 1.7,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 84,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 77,
+      "name": "Parry & Strike",
+      "displayedName": "Parry & Strike",
+      "timestampSeconds": 45.0,
+      "range": 1.9,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 92.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 95,
+      "name": "Spin Back Fist",
+      "displayedName": "Spin Back Fist",
+      "timestampSeconds": 45.6,
+      "range": 2.1,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 94.4,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 115,
+      "name": "Uramawashi",
+      "displayedName": "Uramawashi",
+      "timestampSeconds": 46.2,
+      "range": 1.8,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 100,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 84,
+      "name": "Reaching Maegeri",
+      "displayedName": "Reaching Maegeri",
+      "timestampSeconds": 46.6,
+      "range": 2.6,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 88.3,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 82,
+      "name": "Pushed Elbow",
+      "displayedName": "Pushed Elbow",
+      "timestampSeconds": 47.2,
+      "range": 1.8,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 108.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 40,
+      "name": "Fast Punch",
+      "displayedName": "Fast Punch",
+      "timestampSeconds": 47.8,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 102.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 116,
+      "name": "Wallop Blow",
+      "displayedName": "Wallop Blow",
+      "timestampSeconds": 48.2,
+      "range": 1.8,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 108.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 25,
+      "name": "Double Palm",
+      "displayedName": "Double Palm",
+      "timestampSeconds": 48.8,
+      "range": 1.8,
+      "staminaCost": 18.6,
+      "staminaDamage": 45,
+      "damage": 102.8,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 23,
+      "name": "Donkey Slap",
+      "displayedName": "Donkey Slap",
+      "timestampSeconds": 49.4,
+      "range": 2.1,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 102.9,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 121,
+      "name": "Reverse Elbow Strike",
+      "displayedName": "Reverse Elbow Strike",
+      "timestampSeconds": 50.0,
+      "range": 1.8,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 82.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 91,
+      "name": "Scissor Kick",
+      "displayedName": "Scissor Kick",
+      "timestampSeconds": 50.4,
+      "range": 2.2,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 115.8,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 109,
+      "name": "Twist Back Kick",
+      "displayedName": "Twist Back Kick",
+      "timestampSeconds": 51.0,
+      "range": 2,
+      "staminaCost": 15.2,
+      "staminaDamage": 45,
+      "damage": 120.2,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 34,
+      "name": "Eye Poke",
+      "displayedName": "Eye Poke",
+      "timestampSeconds": 51.6,
+      "range": 2.8,
+      "staminaCost": 15.2,
+      "staminaDamage": 55,
+      "damage": 82.9,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 67,
+      "name": "Light Sidekick",
+      "displayedName": "Light Sidekick",
+      "timestampSeconds": 52.0,
+      "range": 1.8,
+      "staminaCost": 14.3,
+      "staminaDamage": 45,
+      "damage": 114,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 68,
+      "name": "Liver Knee",
+      "displayedName": "Liver Knee",
+      "timestampSeconds": 52.6,
+      "range": 2.2,
+      "staminaCost": 16,
+      "staminaDamage": 55,
+      "damage": 123.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 7,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 117,
+      "name": "Whirlwind Double Punch",
+      "displayedName": "Whirlwind Double Punch",
+      "timestampSeconds": 53.2,
+      "range": 2,
+      "staminaCost": 16,
+      "staminaDamage": 50,
+      "damage": 118.1,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 35,
+      "name": "Face Backfist",
+      "displayedName": "Face Backfist",
+      "timestampSeconds": 53.8,
+      "range": 2.2,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 145.3,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 55,
+      "name": "Illusion Twist Kick",
+      "displayedName": "Illusion Twist Kick",
+      "timestampSeconds": 54.2,
+      "range": 2.2,
+      "staminaCost": 17.8,
+      "staminaDamage": 65,
+      "damage": 153.9,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 107,
+      "name": "Tetsuzanko",
+      "displayedName": "Tetsuzanko",
+      "timestampSeconds": 54.8,
+      "range": 2.1,
+      "staminaCost": 17.8,
+      "staminaDamage": 65,
+      "damage": 153.9,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 93,
+      "name": "Slap Kick",
+      "displayedName": "Slap Kick",
+      "timestampSeconds": 55.2,
+      "range": 2.4,
+      "staminaCost": 17.8,
+      "staminaDamage": 65,
+      "damage": 152.7,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 81,
+      "name": "Pushed Back Kick",
+      "displayedName": "Pushed Back Kick",
+      "timestampSeconds": 55.8,
+      "range": 2.4,
+      "staminaCost": 18.7,
+      "staminaDamage": 115,
+      "damage": 116.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      }
+    },
+    {
+      "id": 79,
+      "name": "Power Mawashi",
+      "displayedName": "Power Mawashi",
+      "timestampSeconds": 56.2,
+      "range": 2.3,
+      "staminaCost": 18.7,
+      "staminaDamage": 80,
+      "damage": 187.7,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 64,
+      "name": "Knee Strike",
+      "displayedName": "Knee Strike",
+      "timestampSeconds": 56.8,
+      "range": 2.3,
+      "staminaCost": 19.5,
+      "staminaDamage": 130,
+      "damage": 134,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 12
+        }
+      }
+    },
+    {
+      "id": 31,
+      "name": "Drunken Smash",
+      "displayedName": "Drunken Smash",
+      "timestampSeconds": 57.2,
+      "range": 2.4,
+      "staminaCost": 19.5,
+      "staminaDamage": 90,
+      "damage": 187.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 13,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 48,
+      "name": "Guts Punch",
+      "displayedName": "Guts Punch",
+      "timestampSeconds": 57.8,
+      "range": 2.3,
+      "staminaCost": 19.5,
+      "staminaDamage": 90,
+      "damage": 189,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 46,
+      "name": "Grab Punch",
+      "displayedName": "Grab Punch",
+      "timestampSeconds": 58.4,
+      "range": 2.5,
+      "staminaCost": 20.4,
+      "staminaDamage": 75,
+      "damage": 141.1,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 9,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 62,
+      "name": "Jumped Spin kick",
+      "displayedName": "Jumped Spin Kick",
+      "timestampSeconds": 58.8,
+      "range": 2.6,
+      "staminaCost": 22.2,
+      "staminaDamage": 105,
+      "damage": 212.8,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 13,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 113,
+      "name": "Upper Elbow",
+      "displayedName": "Upper Elbow",
+      "timestampSeconds": 59.4,
+      "range": 2.5,
+      "staminaCost": 22.2,
+      "staminaDamage": 105,
+      "damage": 223.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 99,
+      "name": "Spinning Wide Hook",
+      "displayedName": "Spinning Wide Hook",
+      "timestampSeconds": 59.8,
+      "range": 2.4,
+      "staminaCost": 22.2,
+      "staminaDamage": 105,
+      "damage": 228.5,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 54,
+      "name": "Horse Kick",
+      "displayedName": "Horse Kick",
+      "timestampSeconds": 60.4,
+      "range": 3.2,
+      "staminaCost": 22.2,
+      "staminaDamage": 105,
+      "damage": 196.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 13,
+          "guard": 8
+        }
+      }
+    },
+    {
+      "id": 17,
+      "name": "Collar Chop",
+      "displayedName": "Collar Chop",
+      "timestampSeconds": 61.0,
+      "range": 2.7,
+      "staminaCost": 23,
+      "staminaDamage": 170,
+      "damage": 173.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      }
+    },
+    {
+      "id": 101,
+      "name": "Spiral Palm",
+      "displayedName": "Spiral Palm",
+      "timestampSeconds": 61.6,
+      "range": 2.2,
+      "staminaCost": 23,
+      "staminaDamage": 170,
+      "damage": 173.2,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 15,
+          "guard": 15
+        }
+      }
+    },
+    {
+      "id": 76,
+      "name": "Outward Kick",
+      "displayedName": "Outward Kick",
+      "timestampSeconds": 62.0,
+      "range": 1.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 82.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 7,
+      "name": "Back Ura",
+      "displayedName": "Back Ura",
+      "timestampSeconds": 62.6,
+      "range": 1.7,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 89.2,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 106,
+      "name": "Temple Knock",
+      "displayedName": "Temple Knock",
+      "timestampSeconds": 63.0,
+      "range": 1.8,
+      "staminaCost": 12.6,
+      "staminaDamage": 20,
+      "damage": 82.6,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 96,
+      "name": "Spin Elbow",
+      "displayedName": "Spin Elbow",
+      "timestampSeconds": 63.6,
+      "range": 1.8,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 86.6,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 111,
+      "name": "Underknee kick",
+      "displayedName": "Underknee Kick",
+      "timestampSeconds": 64.2,
+      "range": 2,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 92.7,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 112,
+      "name": "Upper Backfist",
+      "displayedName": "Upper Backfist",
+      "timestampSeconds": 64.6,
+      "range": 2.3,
+      "staminaCost": 13.4,
+      "staminaDamage": 25,
+      "damage": 88.3,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 24,
+      "name": "Double Fist Stretch",
+      "displayedName": "Double Fist Stretch",
+      "timestampSeconds": 65.2,
+      "range": 2.2,
+      "staminaCost": 14.3,
+      "staminaDamage": 40,
+      "damage": 102.8,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 58,
+      "name": "Jackhammer Punch",
+      "displayedName": "Jackhammer Punch",
+      "timestampSeconds": 65.6,
+      "range": 2.2,
+      "staminaCost": 16.9,
+      "staminaDamage": 60,
+      "damage": 123.4,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 71,
+      "name": "Low Spin Heel",
+      "displayedName": "Low Spin Heel",
+      "timestampSeconds": 66.2,
+      "range": 2,
+      "staminaCost": 17.8,
+      "staminaDamage": 65,
+      "damage": 155.1,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 89,
+      "name": "Roll Uppercut",
+      "displayedName": "Roll Uppercut",
+      "timestampSeconds": 66.8,
+      "range": 2.4,
+      "staminaCost": 18.7,
+      "staminaDamage": 80,
+      "damage": 174.5,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 2,
+      "name": "Axe Kick",
+      "displayedName": "Axe Kick",
+      "timestampSeconds": 67.2,
+      "range": 2,
+      "staminaCost": 19.5,
+      "staminaDamage": 90,
+      "damage": 189,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 104,
+      "name": "Surging Palm",
+      "displayedName": "Surging Palm",
+      "timestampSeconds": 67.6,
+      "range": 2.6,
+      "staminaCost": 19.5,
+      "staminaDamage": 85,
+      "damage": 179.1,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 110,
+      "name": "Twist Parry Strike",
+      "displayedName": "Twist Parry Strike",
+      "timestampSeconds": 68.2,
+      "range": 2.5,
+      "staminaCost": 19.5,
+      "staminaDamage": 90,
+      "damage": 183.4,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 97,
+      "name": "Spinning Flute Swing",
+      "displayedName": "Spinning Flute Swing",
+      "timestampSeconds": 70.4,
+      "range": 2.5,
+      "staminaCost": 19.5,
+      "staminaDamage": 85,
+      "damage": 181.7,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    }
+  ]
+}
