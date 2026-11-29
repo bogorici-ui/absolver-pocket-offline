@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+*.tsbuildinfo
+*.log
+*.zip
+# Never publish personal deck exports or backups.
+backups/
+absolver-pocket-backup-*.json

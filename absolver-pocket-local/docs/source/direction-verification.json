@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-09-25T20:49:31.437307+00:00",
+  "website": "https://absolver.dev",
+  "api": [
+    "https://api.absolver.dev/barehands.json",
+    "https://api.absolver.dev/sword.json"
+  ],
+  "recordCount": 197,
+  "apiMatchesBundledSnapshot": true,
+  "sha256": {
+    "barehands": "96c25705f9f79163a4b8a1632d7fa041d3b882d8a335bc77fa5a52673aa28fbc",
+    "sword": "0cd8bb6bf90301152126e78cb4927c3bdcb22b18f25a3f87168ac639ac425565"
+  },
+  "liveBundle": {
+    "url": "https://absolver.dev/bundle.js",
+    "sha256": "886540873fa0a459efefa98116787fd5d796c60b4ed9d0e35dd391345c5f7315"
+  },
+  "hitRules": {
+    "same": "The side of the starting quadrant",
+    "diff": "The opposite side of the starting quadrant",
+    "both": "Both sides, regardless of starting quadrant"
+  },
+  "bothSideMoves": [
+    "Hadrunken",
+    "Obvious Slash"
+  ],
+  "sideFieldFallbacks": [
+    "Hook",
+    "Mill Punch",
+    "Parry & Strike",
+    "Pushed Elbow"
+  ],
+  "sourceAliases": [
+    "DIFF and different are interpreted as diff; side is used only if hits is absent."
+  ],
+  "verificationScope": "Source data and the live editor\u2019s attack-tile logic; not an independent in-game animation review."
+}

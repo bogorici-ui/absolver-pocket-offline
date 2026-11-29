@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Reverse Elbow Strike",
+    "style": "unspecified",
+    "stance": {
+      "barehands": {
+        "BACK_LEFT": "BACK_LEFT",
+        "BACK_RIGHT": "BACK_RIGHT"
+      },
+      "sword": false
+    },
+    "height": "mid",
+    "type": "thrust",
+    "range": 1.8,
+    "staminaCost": 14.3,
+    "staminaDamage": 45,
+    "damage": 84.1,
+    "frames": {
+      "startup": 14,
+      "advantage": {
+        "hit": 6,
+        "guard": 6
+      }
+    },
+    "modifiers": [],
+    "ownerNotes": [
+      "Added from the app owner’s in-game screenshot and supplied stats on October 6, 2026. Impact on guard is 45; damage is 84.1.",
+      "Ending quadrant confirmed by the app owner on October 6, 2026: stays in back left or back right, following the previous attack's ending quadrant in a sequence.",
+      "Combat style and special property have not been confirmed. Artwork recreated from the app owner's in-game icon on October 6, 2026."
+    ],
+    "propertiesConfirmed": false,
+    "hits": "diff",
+    "mechanicsNotes": [
+      "Hit direction corrected by the app owner on November 14, 2026: Reverse Elbow Strike hits from the opposite side of its starting stance — Right from back left, Left from back right. It stays in the same back stance."
+    ]
+  },
+  {
+    "name": "Driving Palm",
+    "style": "unspecified",
+    "stance": {
+      "barehands": {
+        "FRONT_LEFT": "BACK_LEFT",
+        "BACK_LEFT": "BACK_LEFT",
+        "FRONT_RIGHT": "BACK_RIGHT",
+        "BACK_RIGHT": "BACK_RIGHT"
+      },
+      "sword": false
+    },
+    "hits": "same",
+    "height": "mid",
+    "type": "thrust",
+    "range": 2.3,
+    "staminaCost": 16,
+    "staminaDamage": 55,
+    "damage": 84.3,
+    "frames": {
+      "startup": 15,
+      "advantage": {
+        "hit": 7,
+        "guard": 7
+      }
+    },
+    "modifiers": [],
+    "propertiesConfirmed": false,
+    "ownerNotes": [
+      "Added from Coovlen's in-game screenshot on October 12, 2026. Uses the right-hand Driving Palm values: damage 84.3, range 2.3 m, stamina cost 16, impact on guard 55, startup 15F, hit/block advantage +7/+7F, mid thrust.",
+      "Hits Left from either left quadrant and Right from either right quadrant. Combat style, special property and sword compatibility have not been confirmed.",
+      "Artwork recreated from Coovlen's supplied Driving Palm move icon."
+    ],
+    "mechanicsNotes": [
+      "Ending stance corrected by the app owner on November 14, 2026: Driving Palm always ends in a back stance — both left starting stances end in back left, and both right starting stances end in back right. It never transitions into a front stance."
+    ]
+  }
+]

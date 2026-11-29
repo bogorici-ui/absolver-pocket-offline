@@ -1,0 +1,3257 @@
+{
+  "source": {
+    "title": "Absolver moves frame data.xlsx",
+    "url": "https://docs.google.com/spreadsheets/d/1Y8m6OlBaeWYlIxu9q9sGtRDF0ylK9r8j/edit",
+    "modifiedAt": "2026-11-25T10:10:25.918Z",
+    "retrievedOn": "2026-11-25",
+    "sha256": "770cdc2cad66b0515bb9a26679fbe8ca11bc0bcd01546afbac9ed79595c73d18",
+    "credit": "j0ker (style ability tests); Goji (Plus move measurements)",
+    "displayFps": 30,
+    "moveConversion": "Move feint columns are already 30 fps; use their values directly.",
+    "classConversion": "Style ability frame columns are 60 fps. Display ceil(value / 2).",
+    "classCaveat": "The source labels style ability tests approximate. The style section is not identified as Plus-specific; it is a historical reference, not a verified current Plus patch measurement."
+  },
+  "moves": [
+    {
+      "id": 0,
+      "name": "360 Tornado Kick",
+      "sourceName": "360 Tornado Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 130,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B130",
+      "remainingCell": "C130",
+      "point": 11.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 1,
+      "name": "Ankle Stamp",
+      "sourceName": "Ankle Stamp",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 17,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B17",
+      "remainingCell": "C17",
+      "point": 6.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 2,
+      "name": "Axe Kick",
+      "sourceName": "Axe Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 123,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B123",
+      "remainingCell": "C123",
+      "point": 12.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 3,
+      "name": "Back Fist",
+      "sourceName": "Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 93,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B93",
+      "remainingCell": "C93",
+      "point": 10.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 4,
+      "name": "Back Hop Wrist",
+      "sourceName": "Back Hop Wrist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 8,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B8",
+      "remainingCell": "C8",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 5,
+      "name": "Back Tripped Kick",
+      "sourceName": "Back Tripped Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 36,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B36",
+      "remainingCell": "C36",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 6,
+      "name": "Back Turn Wrist",
+      "sourceName": "Back Turn Wrist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 10,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B10",
+      "remainingCell": "C10",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 7,
+      "name": "Back Ura",
+      "sourceName": "Back Ura",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 21,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B21",
+      "remainingCell": "C21",
+      "point": 6.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 8,
+      "name": "Backfall Strike",
+      "sourceName": "Backfall Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 35,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B35",
+      "remainingCell": "C35",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 9,
+      "name": "Bending Palm",
+      "sourceName": "Bending Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 100,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B100",
+      "remainingCell": "C100",
+      "point": 13.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 10,
+      "name": "Blink Punch",
+      "sourceName": "Blink Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 7,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B7",
+      "remainingCell": "C7",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 11,
+      "name": "Body Blow",
+      "sourceName": "Body Blow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 98,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B98",
+      "remainingCell": "C98",
+      "point": 12.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 12,
+      "name": "Bounce Knee",
+      "sourceName": "Bounce Knee",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 90,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B90",
+      "remainingCell": "C90",
+      "point": 12.0,
+      "toImpact": 4.0
+    },
+    {
+      "id": 13,
+      "name": "Calbot",
+      "sourceName": "Calbot",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 154,
+      "fps": 30,
+      "status": "unavailable",
+      "pointCell": "B154",
+      "remainingCell": "C154",
+      "note": "The source explicitly marks Calbot as unable to feint."
+    },
+    {
+      "id": 14,
+      "name": "Charged Haymaker",
+      "sourceName": "Charged Haymaker",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 137,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B137",
+      "remainingCell": "C137",
+      "point": 12.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 15,
+      "name": "Chin Palm",
+      "sourceName": "Chin Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 23,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B23",
+      "remainingCell": "C23",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 16,
+      "name": "Cleaver Blow",
+      "sourceName": "Cleaver Blow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 87,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B87",
+      "remainingCell": "C87",
+      "point": 10.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 17,
+      "name": "Collar Chop",
+      "sourceName": "Collar Chop",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 150,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B150",
+      "remainingCell": "C150",
+      "point": 13.0,
+      "toImpact": 12.0
+    },
+    {
+      "id": 18,
+      "name": "Cross Punch",
+      "sourceName": "Cross Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 66,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B66",
+      "remainingCell": "C66",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 19,
+      "name": "Crouching Elbow",
+      "sourceName": "Crouching Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 37,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B37",
+      "remainingCell": "C37",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 20,
+      "name": "Crushing Palm",
+      "sourceName": "Crushing Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 85,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B85",
+      "remainingCell": "C85",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 21,
+      "name": "Curled Up Uppercut",
+      "sourceName": "Curled Uppercut",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 75,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B75",
+      "remainingCell": "C75",
+      "point": 9.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 22,
+      "name": "Direct Punch",
+      "sourceName": "Direct Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 6,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B6",
+      "remainingCell": "C6",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 23,
+      "name": "Donkey Slap",
+      "sourceName": "Donkey Slap",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 64,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B64",
+      "remainingCell": "C64",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 24,
+      "name": "Double Fist Stretch",
+      "sourceName": "Double Fist Stretch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 61,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B61",
+      "remainingCell": "C61",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 25,
+      "name": "Double Palm",
+      "sourceName": "Double Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 57,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B57",
+      "remainingCell": "C57",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 26,
+      "name": "Double Spike Kick",
+      "sourceName": "Double Spike Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 67,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B67",
+      "remainingCell": "C67",
+      "point": 9.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 27,
+      "name": "Double Wata",
+      "sourceName": "Double Wata",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 60,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B60",
+      "remainingCell": "C60",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 28,
+      "name": "Drunk Crane",
+      "sourceName": "Drunk Crane",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 27,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B27",
+      "remainingCell": "C27",
+      "point": 7.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 29,
+      "name": "Drunk Stomp",
+      "sourceName": "Drunk Stomp",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 58,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B58",
+      "remainingCell": "C58",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 30,
+      "name": "Drunken Paw",
+      "sourceName": "Drunken Paw",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 133,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B133",
+      "remainingCell": "C133",
+      "point": 12.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 31,
+      "name": "Drunken Smash",
+      "sourceName": "Drunken Smash",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 121,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B121",
+      "remainingCell": "C121",
+      "point": 10.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 32,
+      "name": "Dwit Chagi",
+      "sourceName": "Dwit Chagi",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 78,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B78",
+      "remainingCell": "C78",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 33,
+      "name": "Elbow Stumble",
+      "sourceName": "Elbow Stumble",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 43,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B43",
+      "remainingCell": "C43",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 34,
+      "name": "Eye Poke",
+      "sourceName": "Eye Poke",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 72,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B72",
+      "remainingCell": "C72",
+      "point": 7.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 35,
+      "name": "Face Backfist",
+      "sourceName": "Face Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 99,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B99",
+      "remainingCell": "C99",
+      "point": 12.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 36,
+      "name": "Falcon Punch",
+      "sourceName": "Falcon Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 139,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B139",
+      "remainingCell": "C139",
+      "point": 13.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 37,
+      "name": "Fast Back Fist",
+      "sourceName": "Fast Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 3,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B3",
+      "remainingCell": "C3",
+      "point": 5.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 38,
+      "name": "Fast Cross",
+      "sourceName": "Fast Cross",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 32,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B32",
+      "remainingCell": "C32",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 39,
+      "name": "Fast Elbow",
+      "sourceName": "Fast Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 11,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B11",
+      "remainingCell": "C11",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 40,
+      "name": "Fast Punch",
+      "sourceName": "Fast Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 54,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B54",
+      "remainingCell": "C54",
+      "point": 7.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 41,
+      "name": "Fencing Punch",
+      "sourceName": "Fencing Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 46,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B46",
+      "remainingCell": "C46",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 42,
+      "name": "Foot Slap",
+      "sourceName": "Foot Slap",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 42,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B42",
+      "remainingCell": "C42",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 43,
+      "name": "Front Kick",
+      "sourceName": "Front Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 124,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B124",
+      "remainingCell": "C124",
+      "point": 12.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 44,
+      "name": "Front Sweep",
+      "sourceName": "Front Sweep",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 76,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B76",
+      "remainingCell": "C76",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 45,
+      "name": "Furious Uppercut",
+      "sourceName": "Furious Uppercut",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 140,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B140",
+      "remainingCell": "C140",
+      "point": 16.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 46,
+      "name": "Grab Punch",
+      "sourceName": "Grab Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 129,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B129",
+      "remainingCell": "C129",
+      "point": 9.0,
+      "toImpact": 12.0
+    },
+    {
+      "id": 47,
+      "name": "Gut Punch",
+      "sourceName": "Gut Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 24,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B24",
+      "remainingCell": "C24",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 48,
+      "name": "Guts Punch",
+      "sourceName": "Guts Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 120,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B120",
+      "remainingCell": "C120",
+      "point": 10.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 49,
+      "name": "Hadrunken",
+      "sourceName": "Hadrunken",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 132,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B132",
+      "remainingCell": "C132",
+      "point": 11.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 50,
+      "name": "Hammer Kick",
+      "sourceName": "Hammer Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 122,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B122",
+      "remainingCell": "C122",
+      "point": 12.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 51,
+      "name": "Handstand Kick",
+      "sourceName": "Handstand Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 73,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B73",
+      "remainingCell": "C73",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 52,
+      "name": "Heel to Knee",
+      "sourceName": "Heel to Knee",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 18,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B18",
+      "remainingCell": "C18",
+      "point": 7.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 53,
+      "name": "Hook",
+      "sourceName": "Hook",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 40,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B40",
+      "remainingCell": "C40",
+      "point": 6.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 54,
+      "name": "Horse Kick",
+      "sourceName": "Horse Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 143,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B143",
+      "remainingCell": "C143",
+      "point": 14.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 55,
+      "name": "Illusion Twist Kick",
+      "sourceName": "Illusion Twist Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 109,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B109",
+      "remainingCell": "C109",
+      "point": 13.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 56,
+      "name": "Inside Kick",
+      "sourceName": "Inside Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 31,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B31",
+      "remainingCell": "C31",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 57,
+      "name": "Jab Punch",
+      "sourceName": "Jab Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 5,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B5",
+      "remainingCell": "C5",
+      "point": 6.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 58,
+      "name": "Jackhammer Punch",
+      "sourceName": "Jackhammer Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 94,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B94",
+      "remainingCell": "C94",
+      "point": 11.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 59,
+      "name": "Jar Bash",
+      "sourceName": "Jar Bash",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 55,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B55",
+      "remainingCell": "C55",
+      "point": 7.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 60,
+      "name": "Jump Out Elbow",
+      "sourceName": "Jump Out Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 134,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B134",
+      "remainingCell": "C134",
+      "point": 13.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 61,
+      "name": "Jumped Light Kick",
+      "sourceName": "Jumped Light Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 16,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B16",
+      "remainingCell": "C16",
+      "point": 6.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 62,
+      "name": "Jumped Spin kick",
+      "sourceName": "Jumped Spin Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 146,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B146",
+      "remainingCell": "C146",
+      "point": 15.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 63,
+      "name": "Jumping Risekick",
+      "sourceName": "Jumping Rise Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 84,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B84",
+      "remainingCell": "C84",
+      "point": 8.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 64,
+      "name": "Knee Strike",
+      "sourceName": "Knee Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 118,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B118",
+      "remainingCell": "C118",
+      "point": 10.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 65,
+      "name": "Knife Hand Strike",
+      "sourceName": "Knife Hand Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 9,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B9",
+      "remainingCell": "C9",
+      "point": 6.0,
+      "toImpact": 4.0
+    },
+    {
+      "id": 66,
+      "name": "Leg Breaker",
+      "sourceName": "Leg Breaker",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 106,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B106",
+      "remainingCell": "C106",
+      "point": 12.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 67,
+      "name": "Light Sidekick",
+      "sourceName": "Light Side Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 74,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B74",
+      "remainingCell": "C74",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 68,
+      "name": "Liver Knee",
+      "sourceName": "Liver Knee",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 89,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B89",
+      "remainingCell": "C89",
+      "point": 11.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 69,
+      "name": "Low Backfist",
+      "sourceName": "Low Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 29,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B29",
+      "remainingCell": "C29",
+      "point": 7.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 70,
+      "name": "Low Kick",
+      "sourceName": "Low Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 56,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B56",
+      "remainingCell": "C56",
+      "point": 7.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 71,
+      "name": "Low Spin Heel",
+      "sourceName": "Low Spin Heel",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 107,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B107",
+      "remainingCell": "C107",
+      "point": 12.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 72,
+      "name": "Mawashi",
+      "sourceName": "Mawashi",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 4,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B4",
+      "remainingCell": "C4",
+      "point": 5.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 73,
+      "name": "Meia Lua",
+      "sourceName": "MeiaLua",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 105,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B105",
+      "remainingCell": "C105",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 74,
+      "name": "Mill Punch",
+      "sourceName": "Mill Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 59,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B59",
+      "remainingCell": "C59",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 75,
+      "name": "One Inch Punch",
+      "sourceName": "One Inch Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 149,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B149",
+      "remainingCell": "C149",
+      "point": 12.0,
+      "toImpact": 13.0
+    },
+    {
+      "id": 76,
+      "name": "Outward Kick",
+      "sourceName": "Outward Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 33,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B33",
+      "remainingCell": "C33",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 77,
+      "name": "Parry & Strike",
+      "sourceName": "Parry & Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 48,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B48",
+      "remainingCell": "C48",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 78,
+      "name": "Plexus Elbow",
+      "sourceName": "Plexus Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 119,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B119",
+      "remainingCell": "C119",
+      "point": 10.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 79,
+      "name": "Power Mawashi",
+      "sourceName": "Power Mawashi",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 112,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B112",
+      "remainingCell": "C112",
+      "point": 10.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 80,
+      "name": "Pulmonary Palm",
+      "sourceName": "Pulmonary Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 97,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B97",
+      "remainingCell": "C97",
+      "point": 12.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 81,
+      "name": "Pushed Back Kick",
+      "sourceName": "Pushed Back Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 113,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B113",
+      "remainingCell": "C113",
+      "point": 13.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 82,
+      "name": "Pushed Elbow",
+      "sourceName": "Pushed Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 62,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B62",
+      "remainingCell": "C62",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 83,
+      "name": "Rabbit Punch",
+      "sourceName": "Rabbit Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 25,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B25",
+      "remainingCell": "C25",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 84,
+      "name": "Reaching Maegeri",
+      "sourceName": "Reaching Maegeri",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 47,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B47",
+      "remainingCell": "C47",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 85,
+      "name": "Reaching Mawashi",
+      "sourceName": "Reaching Mawashi",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 79,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B79",
+      "remainingCell": "C79",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 86,
+      "name": "Rising Kick",
+      "sourceName": "Rising Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 80,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B80",
+      "remainingCell": "C80",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 87,
+      "name": "Roll Back Fist",
+      "sourceName": "Roll Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 88,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B88",
+      "remainingCell": "C88",
+      "point": 11.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 88,
+      "name": "Roll Punch",
+      "sourceName": "Roll Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 95,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B95",
+      "remainingCell": "C95",
+      "point": 11.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 89,
+      "name": "Roll Uppercut",
+      "sourceName": "Roll Uppercut",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 114,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B114",
+      "remainingCell": "C114",
+      "point": 14.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 90,
+      "name": "Run-up Strike",
+      "sourceName": "Run-up Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 131,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B131",
+      "remainingCell": "C131",
+      "point": 11.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 91,
+      "name": "Scissor Kick",
+      "sourceName": "Scissor Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 77,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B77",
+      "remainingCell": "C77",
+      "point": 10.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 92,
+      "name": "Side Kick",
+      "sourceName": "Side Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 96,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B96",
+      "remainingCell": "C96",
+      "point": 11.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 93,
+      "name": "Slap Kick",
+      "sourceName": "Slap Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 108,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B108",
+      "remainingCell": "C108",
+      "point": 12.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 94,
+      "name": "Soto-uke",
+      "sourceName": "Soto-Uke",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 26,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B26",
+      "remainingCell": "C26",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 95,
+      "name": "Spin Back Fist",
+      "sourceName": "Spin Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 51,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B51",
+      "remainingCell": "C51",
+      "point": 10.0,
+      "toImpact": 4.0
+    },
+    {
+      "id": 96,
+      "name": "Spin Elbow",
+      "sourceName": "Spin Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 14,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B14",
+      "remainingCell": "C14",
+      "point": 6.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 97,
+      "name": "Spinning Flute Swing",
+      "sourceName": "Flute Swing",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 117,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B117",
+      "remainingCell": "C117",
+      "point": 9.0,
+      "toImpact": 12.0
+    },
+    {
+      "id": 98,
+      "name": "Spinning High Kick",
+      "sourceName": "Spinning High Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 138,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B138",
+      "remainingCell": "C138",
+      "point": 12.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 99,
+      "name": "Spinning Wide Hook",
+      "sourceName": "Spinning Wide Hook",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 145,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B145",
+      "remainingCell": "C145",
+      "point": 15.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 100,
+      "name": "Spiral Back Punch",
+      "sourceName": "Spiral Back Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 104,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B104",
+      "remainingCell": "C104",
+      "point": 10.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 101,
+      "name": "Spiral Palm",
+      "sourceName": "Spiral Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 151,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B151",
+      "remainingCell": "C151",
+      "point": 13.0,
+      "toImpact": 12.0
+    },
+    {
+      "id": 102,
+      "name": "Straight Punch",
+      "sourceName": "Straight Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 41,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B41",
+      "remainingCell": "C41",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 103,
+      "name": "Stretch Out Hook",
+      "sourceName": "Stretch-Out Hook",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 34,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B34",
+      "remainingCell": "C34",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 104,
+      "name": "Surging Palm",
+      "sourceName": "Surging Palm",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 125,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B125",
+      "remainingCell": "C125",
+      "point": 12.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 105,
+      "name": "Switch Kick",
+      "sourceName": "Switch Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 44,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B44",
+      "remainingCell": "C44",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 106,
+      "name": "Temple Knock",
+      "sourceName": "Temple Knock",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 30,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B30",
+      "remainingCell": "C30",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 107,
+      "name": "Tetsuzanko",
+      "sourceName": "Tetsuzanko",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 103,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B103",
+      "remainingCell": "C103",
+      "point": 10.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 108,
+      "name": "Tripped Kick",
+      "sourceName": "Tripped Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 69,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B69",
+      "remainingCell": "C69",
+      "point": 10.0,
+      "toImpact": 4.0
+    },
+    {
+      "id": 109,
+      "name": "Twist Back Kick",
+      "sourceName": "Twist Back Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 81,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B81",
+      "remainingCell": "C81",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 110,
+      "name": "Twist Parry Strike",
+      "sourceName": "Twist Parry Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 126,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B126",
+      "remainingCell": "C126",
+      "point": 12.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 111,
+      "name": "Underknee kick",
+      "sourceName": "Underknee Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 50,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B50",
+      "remainingCell": "C50",
+      "point": 9.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 112,
+      "name": "Upper Backfist",
+      "sourceName": "Upper Back Fist",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 45,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B45",
+      "remainingCell": "C45",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 113,
+      "name": "Upper Elbow",
+      "sourceName": "Upper Elbow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 144,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B144",
+      "remainingCell": "C144",
+      "point": 14.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 114,
+      "name": "Uraken",
+      "sourceName": "Uraken",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 28,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B28",
+      "remainingCell": "C28",
+      "point": 7.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 115,
+      "name": "Uramawashi",
+      "sourceName": "Uramawashi",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 49,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B49",
+      "remainingCell": "C49",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 116,
+      "name": "Wallop Blow",
+      "sourceName": "Wallop Blow",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 68,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B68",
+      "remainingCell": "C68",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 117,
+      "name": "Whirlwind Double Punch",
+      "sourceName": "Whirlwind Double Punch",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 86,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B86",
+      "remainingCell": "C86",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 118,
+      "name": "Winged Back Kick",
+      "sourceName": "Winged Back Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 63,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B63",
+      "remainingCell": "C63",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 119,
+      "name": "Wobble Low Kick",
+      "sourceName": "Wobble Low Kick",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 22,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B22",
+      "remainingCell": "C22",
+      "point": 6.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 120,
+      "name": "Wrist Jab",
+      "sourceName": "Wrist Jab",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 15,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B15",
+      "remainingCell": "C15",
+      "point": 6.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 121,
+      "name": "Reverse Elbow Strike",
+      "sourceName": "Reverse Elbow Strike",
+      "sheet": "Absolver + Barehands from Goji",
+      "row": 65,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "B65",
+      "remainingCell": "C65",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 122,
+      "name": "Arc Slash",
+      "sourceName": "Arc Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 53,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C53",
+      "remainingCell": "D53",
+      "point": 10.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 123,
+      "name": "Body Slicing",
+      "sourceName": "Body Slicing",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 100,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C100",
+      "remainingCell": "D100",
+      "point": 17.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 124,
+      "name": "Buchinmo",
+      "sourceName": "Buchinmo",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 89,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C89",
+      "remainingCell": "D89",
+      "point": 15.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 125,
+      "name": "Chest Stab",
+      "sourceName": "Chest Stab",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 7,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C7",
+      "remainingCell": "D7",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 126,
+      "name": "Circular Slash",
+      "sourceName": "Circular Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 20,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C20",
+      "remainingCell": "D20",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 127,
+      "name": "Corkscrew Thrust",
+      "sourceName": "Corkscrew Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 9,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C9",
+      "remainingCell": "D9",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 128,
+      "name": "Dash Slash",
+      "sourceName": "Dash Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 58,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C58",
+      "remainingCell": "D58",
+      "point": 11.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 129,
+      "name": "Digging Parry Elbow",
+      "sourceName": "Digging Parry Elbow",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 74,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C74",
+      "remainingCell": "D74",
+      "point": 13.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 130,
+      "name": "Double Thrust",
+      "sourceName": "Double Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 23,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C23",
+      "remainingCell": "D23",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 131,
+      "name": "Drop Slash",
+      "sourceName": "Drop Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 65,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C65",
+      "remainingCell": "D65",
+      "point": 13.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 132,
+      "name": "Ducking Spike",
+      "sourceName": "Ducking Spike",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 10,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C10",
+      "remainingCell": "D10",
+      "point": 7.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 133,
+      "name": "Duster Blow",
+      "sourceName": "Duster Blow",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 12,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C12",
+      "remainingCell": "D12",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 134,
+      "name": "Forward Lean Slash",
+      "sourceName": "Forward Lean Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 94,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C94",
+      "remainingCell": "D94",
+      "point": 13.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 135,
+      "name": "Front Stab",
+      "sourceName": "Front Stab",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 18,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C18",
+      "remainingCell": "D18",
+      "point": 7.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 136,
+      "name": "Gatotsu",
+      "sourceName": "Gatotsu",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 61,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C61",
+      "remainingCell": "D61",
+      "point": 12.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 137,
+      "name": "Gokai Slash",
+      "sourceName": "Gokai Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 39,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C39",
+      "remainingCell": "D39",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 138,
+      "name": "Ground Swell Slash",
+      "sourceName": "Ground Swell Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 59,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C59",
+      "remainingCell": "D59",
+      "point": 11.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 139,
+      "name": "Head Splitter",
+      "sourceName": "Head Splitter",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 52,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C52",
+      "remainingCell": "D52",
+      "point": 10.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 140,
+      "name": "Hook Slash",
+      "sourceName": "Hook Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 36,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C36",
+      "remainingCell": "D36",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 141,
+      "name": "Inward Slash",
+      "sourceName": "Inward Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 62,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C62",
+      "remainingCell": "D62",
+      "point": 12.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 142,
+      "name": "Keen Crouch",
+      "sourceName": "Keen Crouch",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 54,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C54",
+      "remainingCell": "D54",
+      "point": 11.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 143,
+      "name": "Kitsuneo Cut",
+      "sourceName": "Kitsuneo Cut",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 15,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C15",
+      "remainingCell": "D15",
+      "point": 9.0,
+      "toImpact": 3.0
+    },
+    {
+      "id": 144,
+      "name": "Leg Stroke",
+      "sourceName": "Leg Stroke",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 14,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C14",
+      "remainingCell": "D14",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 145,
+      "name": "Light Swing Slash",
+      "sourceName": "Light Swing Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 11,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C11",
+      "remainingCell": "D11",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 146,
+      "name": "Light Thrust",
+      "sourceName": "Light Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 37,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C37",
+      "remainingCell": "D37",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 147,
+      "name": "Limbo Thrust",
+      "sourceName": "Limbo Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 33,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C33",
+      "remainingCell": "D33",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 148,
+      "name": "Mill Slash",
+      "sourceName": "Mill Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 38,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C38",
+      "remainingCell": "D38",
+      "point": 10.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 149,
+      "name": "Neck Slash",
+      "sourceName": "Neck Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 19,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C19",
+      "remainingCell": "D19",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 150,
+      "name": "Needle Point",
+      "sourceName": "Needle Point",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 5,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C5",
+      "remainingCell": "D5",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 151,
+      "name": "Nose Stab",
+      "sourceName": "Nose Stab",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 3,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C3",
+      "remainingCell": "D3",
+      "point": 6.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 152,
+      "name": "Obvious Slash",
+      "sourceName": "Obvious Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 96,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C96",
+      "remainingCell": "D96",
+      "point": 15.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 153,
+      "name": "One Handed Slash",
+      "sourceName": "One Handed Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 24,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C24",
+      "remainingCell": "D24",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 154,
+      "name": "Overhead Slash",
+      "sourceName": "Overhead Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 72,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C72",
+      "remainingCell": "D72",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 155,
+      "name": "Painstaking Slash",
+      "sourceName": "Painstaking Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 47,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C47",
+      "remainingCell": "D47",
+      "point": 11.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 156,
+      "name": "Parry Pommel Bash",
+      "sourceName": "Parry Pommel Bash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 83,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C83",
+      "remainingCell": "D83",
+      "point": 15.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 157,
+      "name": "Parry Reverse Low Slash",
+      "sourceName": "Parry Reverse Low Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 81,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C81",
+      "remainingCell": "D81",
+      "point": 14.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 158,
+      "name": "Parry Shove",
+      "sourceName": "Parry Shove",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 78,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C78",
+      "remainingCell": "D78",
+      "point": 11.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 159,
+      "name": "Parry Slash",
+      "sourceName": "Parry Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 103,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C103",
+      "remainingCell": "D103",
+      "point": 15.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 160,
+      "name": "Poke Thrust",
+      "sourceName": "Poke Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 4,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C4",
+      "remainingCell": "D4",
+      "point": 6.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 161,
+      "name": "Pommel Bash",
+      "sourceName": "Pommel Bash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 68,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C68",
+      "remainingCell": "D68",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 162,
+      "name": "Puropera Cut",
+      "sourceName": "Puropera Cut",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 86,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C86",
+      "remainingCell": "D86",
+      "point": 11.0,
+      "toImpact": 11.0
+    },
+    {
+      "id": 163,
+      "name": "Ram Thrust",
+      "sourceName": "Ram Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 21,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C21",
+      "remainingCell": "D21",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 164,
+      "name": "Reverse Feet Thrust",
+      "sourceName": "Reverse Feet Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 70,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C70",
+      "remainingCell": "D70",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 165,
+      "name": "Reverse Hips Slash",
+      "sourceName": "Reverse Hips Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 34,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C34",
+      "remainingCell": "D34",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 166,
+      "name": "Reverse One Handed Slash",
+      "sourceName": "Reverse One Handed Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 43,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C43",
+      "remainingCell": "D43",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 167,
+      "name": "Reverse Rising Slash",
+      "sourceName": "Reverse Rising Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 46,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C46",
+      "remainingCell": "D46",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 168,
+      "name": "Reverse Rising Thrust",
+      "sourceName": "Reverse Rising Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 69,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C69",
+      "remainingCell": "D69",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 169,
+      "name": "Reverse Sharp Slash",
+      "sourceName": "Reverse Sharp Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 95,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C95",
+      "remainingCell": "D95",
+      "point": 15.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 170,
+      "name": "Reverse Twist Slash",
+      "sourceName": "Reverse Twist Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 30,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C30",
+      "remainingCell": "D30",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 171,
+      "name": "Rising Double Hand",
+      "sourceName": "Rising Double Hand",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 63,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C63",
+      "remainingCell": "D63",
+      "point": 12.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 172,
+      "name": "Rising Slash",
+      "sourceName": "Rising Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 8,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C8",
+      "remainingCell": "D8",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 173,
+      "name": "Rising Spin Slash",
+      "sourceName": "Rising Spin Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 75,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C75",
+      "remainingCell": "D75",
+      "point": 14.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 174,
+      "name": "Seven Star Thrust",
+      "sourceName": "Seven Star Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 93,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C93",
+      "remainingCell": "D93",
+      "point": 12.0,
+      "toImpact": 10.0
+    },
+    {
+      "id": 175,
+      "name": "Shapu Furiko",
+      "sourceName": "Shapu Furiko",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 31,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C31",
+      "remainingCell": "D31",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 176,
+      "name": "Shifting Thrust",
+      "sourceName": "Shifting Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 6,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C6",
+      "remainingCell": "D6",
+      "point": 7.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 177,
+      "name": "Sickle Slash",
+      "sourceName": "Sickle Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 51,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C51",
+      "remainingCell": "D51",
+      "point": 9.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 178,
+      "name": "Side Thrust",
+      "sourceName": "Side Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 22,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C22",
+      "remainingCell": "D22",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 179,
+      "name": "Side Wind Thrust",
+      "sourceName": "Side Wind Thrust",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 88,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C88",
+      "remainingCell": "D88",
+      "point": 14.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 180,
+      "name": "Slip Slash",
+      "sourceName": "Slip Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 45,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C45",
+      "remainingCell": "D45",
+      "point": 10.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 181,
+      "name": "Spiral Slash",
+      "sourceName": "Spiral Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 71,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C71",
+      "remainingCell": "D71",
+      "point": 11.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 182,
+      "name": "Spoon Slash",
+      "sourceName": "Spoon Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 57,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C57",
+      "remainingCell": "D57",
+      "point": 9.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 183,
+      "name": "Stumble Slash",
+      "sourceName": "Stumble Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 90,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C90",
+      "remainingCell": "D90",
+      "point": 16.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 184,
+      "name": "Swirl Slash",
+      "sourceName": "Swirl Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 87,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C87",
+      "remainingCell": "D87",
+      "point": 14.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 185,
+      "name": "Tei-nami",
+      "sourceName": "Tei-nami",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 13,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C13",
+      "remainingCell": "D13",
+      "point": 8.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 186,
+      "name": "Tendon Slash",
+      "sourceName": "Tendon Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 50,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C50",
+      "remainingCell": "D50",
+      "point": 8.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 187,
+      "name": "Thigh Slash",
+      "sourceName": "Thigh Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 27,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C27",
+      "remainingCell": "D27",
+      "point": 9.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 188,
+      "name": "Thunder Slash",
+      "sourceName": "Thunder Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 99,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C99",
+      "remainingCell": "D99",
+      "point": 15.0,
+      "toImpact": 9.0
+    },
+    {
+      "id": 189,
+      "name": "Toreador Slash",
+      "sourceName": "Toreador Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 35,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C35",
+      "remainingCell": "D35",
+      "point": 9.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 190,
+      "name": "Twist Hips Slash",
+      "sourceName": "Twist Hips Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 82,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C82",
+      "remainingCell": "D82",
+      "point": 14.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 191,
+      "name": "Typhoon Slash",
+      "sourceName": "Typhoon Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 26,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C26",
+      "remainingCell": "D26",
+      "point": 9.0,
+      "toImpact": 4.0
+    },
+    {
+      "id": 192,
+      "name": "Up Slash",
+      "sourceName": "Up Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 32,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C32",
+      "remainingCell": "D32",
+      "point": 8.0,
+      "toImpact": 7.0
+    },
+    {
+      "id": 193,
+      "name": "Vertical Slash",
+      "sourceName": "Vertical Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 64,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C64",
+      "remainingCell": "D64",
+      "point": 13.0,
+      "toImpact": 5.0
+    },
+    {
+      "id": 194,
+      "name": "Whirl Slash",
+      "sourceName": "Whirl Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 73,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C73",
+      "remainingCell": "D73",
+      "point": 13.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 195,
+      "name": "Wide Slash",
+      "sourceName": "Wide Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 42,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C42",
+      "remainingCell": "D42",
+      "point": 8.0,
+      "toImpact": 8.0
+    },
+    {
+      "id": 196,
+      "name": "Woosh Slash",
+      "sourceName": "Woosh Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 25,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C25",
+      "remainingCell": "D25",
+      "point": 8.0,
+      "toImpact": 6.0
+    },
+    {
+      "id": 197,
+      "name": "Wrist Roll Slash",
+      "sourceName": "Wrist Roll Slash",
+      "sheet": "Absolver + Sword from Goji",
+      "row": 44,
+      "fps": 30,
+      "status": "known",
+      "pointCell": "C44",
+      "remainingCell": "D44",
+      "point": 9.0,
+      "toImpact": 7.0
+    }
+  ],
+  "classes": {
+    "sheet": "Style Ability Data and Misc",
+    "fps": 60,
+    "categories": {
+      "kahlt": {
+        "abilities": [
+          {
+            "name": "Absorb",
+            "fields": [
+              {
+                "label": "Total duration",
+                "frames": 30,
+                "sourceFrames": 60.0,
+                "cell": "B33"
+              },
+              {
+                "label": "Startup / active begins",
+                "frames": 3,
+                "sourceFrames": 6.0,
+                "cell": "B37"
+              },
+              {
+                "label": "Active duration",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "B35"
+              },
+              {
+                "label": "Attack / dodge only begins",
+                "frames": 15,
+                "sourceFrames": 30.0,
+                "cell": "B41"
+              },
+              {
+                "label": "Attack / dodge only duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "B39"
+              },
+              {
+                "label": "Interruptible release begins",
+                "frames": 20,
+                "sourceFrames": 40.0,
+                "cell": "B45"
+              },
+              {
+                "label": "Interruptible release duration",
+                "frames": 10,
+                "sourceFrames": 20.0,
+                "cell": "B43"
+              },
+              {
+                "label": "Unclassified phase duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "B53"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "The source says successful absorb negates hitstun rather than granting frame advantage.",
+          "Earlier visual aura estimates in the sheet are uncertain; the frame values here come from its detailed ability breakdown."
+        ]
+      },
+      "windfall": {
+        "abilities": [
+          {
+            "name": "Duck",
+            "fields": [
+              {
+                "label": "Total duration",
+                "frames": 30,
+                "sourceFrames": 60.0,
+                "cell": "C33"
+              },
+              {
+                "label": "Startup / active begins",
+                "frames": 3,
+                "sourceFrames": 6.0,
+                "cell": "C37"
+              },
+              {
+                "label": "Active duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "C35"
+              },
+              {
+                "label": "Attack / dodge only begins",
+                "frames": 13,
+                "sourceFrames": 26.0,
+                "cell": "C41"
+              },
+              {
+                "label": "Attack / dodge only duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "C39"
+              },
+              {
+                "label": "Interruptible release begins",
+                "frames": 19,
+                "sourceFrames": 38.0,
+                "cell": "C45"
+              },
+              {
+                "label": "Interruptible release duration",
+                "frames": 11,
+                "sourceFrames": 22.0,
+                "cell": "C43"
+              },
+              {
+                "label": "Unclassified phase duration",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "D53"
+              }
+            ]
+          },
+          {
+            "name": "Jump",
+            "fields": [
+              {
+                "label": "Total duration",
+                "frames": 30,
+                "sourceFrames": 60.0,
+                "cell": "D33"
+              },
+              {
+                "label": "Startup / active begins",
+                "frames": 3,
+                "sourceFrames": 6.0,
+                "cell": "D37"
+              },
+              {
+                "label": "Active duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "D35"
+              },
+              {
+                "label": "Attack / dodge only begins",
+                "frames": 13,
+                "sourceFrames": 26.0,
+                "cell": "D41"
+              },
+              {
+                "label": "Attack / dodge only duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "D39"
+              },
+              {
+                "label": "Interruptible release begins",
+                "frames": 19,
+                "sourceFrames": 38.0,
+                "cell": "D45"
+              },
+              {
+                "label": "Interruptible release duration",
+                "frames": 11,
+                "sourceFrames": 22.0,
+                "cell": "D43"
+              },
+              {
+                "label": "Unclassified phase duration",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "D53"
+              }
+            ]
+          },
+          {
+            "name": "Side dodge",
+            "fields": [
+              {
+                "label": "Total duration",
+                "frames": 30,
+                "sourceFrames": 60.0,
+                "cell": "E33"
+              },
+              {
+                "label": "Startup / active begins",
+                "frames": 3,
+                "sourceFrames": 6.0,
+                "cell": "E37"
+              },
+              {
+                "label": "Active duration",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "E35"
+              },
+              {
+                "label": "Attack / dodge only begins",
+                "frames": 13,
+                "sourceFrames": 26.0,
+                "cell": "E41"
+              },
+              {
+                "label": "Attack / dodge only duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "E39"
+              },
+              {
+                "label": "Interruptible release begins",
+                "frames": 19,
+                "sourceFrames": 38.0,
+                "cell": "E45"
+              },
+              {
+                "label": "Interruptible release duration",
+                "frames": 11,
+                "sourceFrames": 22.0,
+                "cell": "E43"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "The detailed breakdown gives side dodge a 5F active duration, while duck and jump have 6F. The generic Avoid summary does not separate directions."
+        ]
+      },
+      "forsaken": {
+        "abilities": [
+          {
+            "name": "Parry",
+            "fields": [
+              {
+                "label": "Total duration",
+                "frames": 34,
+                "sourceFrames": 68.0,
+                "cell": "F33"
+              },
+              {
+                "label": "Startup / active begins",
+                "frames": 3,
+                "sourceFrames": 6.0,
+                "cell": "F37"
+              },
+              {
+                "label": "Active duration",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "F35"
+              },
+              {
+                "label": "Attack / dodge only begins",
+                "frames": 16,
+                "sourceFrames": 32.0,
+                "cell": "F41"
+              },
+              {
+                "label": "Attack / dodge only duration",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "F39"
+              },
+              {
+                "label": "Interruptible release begins",
+                "frames": 22,
+                "sourceFrames": 44.0,
+                "cell": "F45"
+              },
+              {
+                "label": "Interruptible release duration",
+                "frames": 12,
+                "sourceFrames": 24.0,
+                "cell": "F43"
+              },
+              {
+                "label": "Unclassified phase duration",
+                "frames": 8,
+                "sourceFrames": 16.0,
+                "cell": "F53"
+              }
+            ]
+          }
+        ],
+        "notes": []
+      },
+      "faejin": {
+        "abilities": [
+          {
+            "name": "Front Stopper",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 15,
+                "sourceFrames": 30.0,
+                "cell": "C14"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "D14"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 5,
+                "sourceFrames": 9.0,
+                "cell": "E14"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 8,
+                "sourceFrames": 16.0,
+                "cell": "F14"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 7,
+                "sourceFrames": 14.0,
+                "cell": "G14"
+              }
+            ]
+          },
+          {
+            "name": "L/R Front Parry",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 17,
+                "sourceFrames": 33.0,
+                "cell": "C15"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 0,
+                "sourceFrames": 0.0,
+                "cell": "D15"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 8,
+                "sourceFrames": 15.0,
+                "cell": "E15"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 12,
+                "sourceFrames": 23.0,
+                "cell": "F15"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "G15"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "The listed front parry timings describe the L/R front parry action; they are not a 17F defensive parry activation window.",
+          "Back-stance avoid timings and separate defensive parry windows are not listed in this workbook."
+        ]
+      },
+      "stagger": {
+        "abilities": [
+          {
+            "name": "Side Stagger (Same Side)",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 18,
+                "sourceFrames": 36.0,
+                "cell": "C18"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "D18"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 5,
+                "sourceFrames": 9.0,
+                "cell": "E18"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 20.0,
+                "cell": "F18"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 8,
+                "sourceFrames": 16.0,
+                "cell": "G18"
+              }
+            ]
+          },
+          {
+            "name": "Side Stagger (Opposite Side)",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 17,
+                "sourceFrames": 34.0,
+                "cell": "C19"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "D19"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 5,
+                "sourceFrames": 9.0,
+                "cell": "E19"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 20.0,
+                "cell": "F19"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 7,
+                "sourceFrames": 14.0,
+                "cell": "G19"
+              }
+            ]
+          },
+          {
+            "name": "Front Stagger",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 16,
+                "sourceFrames": 31.0,
+                "cell": "C20"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "D20"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "E20"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 19.0,
+                "cell": "F20"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "G20"
+              }
+            ]
+          },
+          {
+            "name": "Back Stagger",
+            "stance": "Front stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 19,
+                "sourceFrames": 37.0,
+                "cell": "C21"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "D21"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "E21"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 12,
+                "sourceFrames": 23.0,
+                "cell": "F21"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 7,
+                "sourceFrames": 14.0,
+                "cell": "G21"
+              }
+            ]
+          },
+          {
+            "name": "Side Stagger (Same Side)",
+            "stance": "Back stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 18,
+                "sourceFrames": 36.0,
+                "cell": "C24"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "D24"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 5,
+                "sourceFrames": 9.0,
+                "cell": "E24"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 20.0,
+                "cell": "F24"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 8,
+                "sourceFrames": 16.0,
+                "cell": "G24"
+              }
+            ]
+          },
+          {
+            "name": "Side Stagger (Opposite Side)",
+            "stance": "Back stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 17,
+                "sourceFrames": 34.0,
+                "cell": "C25"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 5,
+                "sourceFrames": 10.0,
+                "cell": "D25"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 5,
+                "sourceFrames": 9.0,
+                "cell": "E25"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 20.0,
+                "cell": "F25"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 7,
+                "sourceFrames": 14.0,
+                "cell": "G25"
+              }
+            ]
+          },
+          {
+            "name": "Front Stagger",
+            "stance": "Back stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 16,
+                "sourceFrames": 32.0,
+                "cell": "C26"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 6,
+                "sourceFrames": 11.0,
+                "cell": "D26"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "E26"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 10,
+                "sourceFrames": 19.0,
+                "cell": "F26"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "G26"
+              }
+            ]
+          },
+          {
+            "name": "Back Stagger",
+            "stance": "Back stance",
+            "fields": [
+              {
+                "label": "Startup",
+                "frames": 19,
+                "sourceFrames": 37.0,
+                "cell": "C27"
+              },
+              {
+                "label": "Impact to goldlink",
+                "frames": 6,
+                "sourceFrames": 12.0,
+                "cell": "D27"
+              },
+              {
+                "label": "Goldlink window",
+                "frames": 4,
+                "sourceFrames": 8.0,
+                "cell": "E27"
+              },
+              {
+                "label": "First feint frame",
+                "frames": 12,
+                "sourceFrames": 23.0,
+                "cell": "F27"
+              },
+              {
+                "label": "Startup after feint",
+                "frames": 7,
+                "sourceFrames": 14.0,
+                "cell": "G27"
+              }
+            ]
+          }
+        ],
+        "notes": [
+          "The source distinguishes same-side and opposite-side side stagger and records both starting stances."
+        ]
+      }
+    }
+  },
+  "exceptions": [
+    {
+      "sheet": "Absolver + Sword from Goji",
+      "row": 60,
+      "sourceName": "Back Thrust",
+      "reason": "No selectable catalogue record; stance identity remains unverified."
+    }
+  ]
+}

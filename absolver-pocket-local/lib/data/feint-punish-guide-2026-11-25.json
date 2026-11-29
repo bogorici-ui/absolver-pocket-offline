@@ -1,0 +1,1167 @@
+{
+  "source": {
+    "title": "Absolver Plus — Feint Punish Guide by Class and Move (30 fps)",
+    "url": "https://docs.google.com/document/d/1fRhn-oYzHMqYPbB1A9MJrGJXhrJFnW4d4ZbgJ0YGdJs",
+    "readOn": "2026-11-25",
+    "fps": 30,
+    "moveSheet": "Absolver + Barehands from Goji",
+    "impactColumn": "E (stamina removed on block / model reacts)",
+    "formula": "delay = follow-up impact - bait gap",
+    "assumptions": [
+      "Defense starts 3F before the bait impact.",
+      "Immediate goldlink with no extra transition delay.",
+      "Strict boundaries; both ends of a source gap interval must fit.",
+      "Practice candidates, not confirmed punishes.",
+      "No numeric recovery window for Faejin or Stagger; swords are not covered."
+    ]
+  },
+  "defenses": [
+    {
+      "id": "kahlt",
+      "label": "Kahlt absorb",
+      "minDelayExclusive": 5,
+      "maxDelayExclusive": 11
+    },
+    {
+      "id": "windfall",
+      "label": "Windfall duck / jump",
+      "minDelayExclusive": 6,
+      "maxDelayExclusive": 10
+    },
+    {
+      "id": "windfall-side",
+      "label": "Windfall side avoid",
+      "minDelayExclusive": 5,
+      "maxDelayExclusive": 10
+    },
+    {
+      "id": "forsaken",
+      "label": "Forsaken parry",
+      "minDelayExclusive": 5,
+      "maxDelayExclusive": 13
+    }
+  ],
+  "moves": [
+    {
+      "id": 0,
+      "name": "360 Tornado Kick",
+      "sourceName": "360 Tornado Kick",
+      "row": 130,
+      "feint": 11.0,
+      "impact": 22.0,
+      "gapMin": 11.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 1,
+      "name": "Ankle Stamp",
+      "sourceName": "Ankle Stamp",
+      "row": 17,
+      "feint": 6.0,
+      "impact": 13.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 2,
+      "name": "Axe Kick",
+      "sourceName": "Axe Kick",
+      "row": 123,
+      "feint": 12.0,
+      "impact": 21.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 3,
+      "name": "Back Fist",
+      "sourceName": "Back Fist",
+      "row": 93,
+      "feint": 10.0,
+      "impact": 18.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 5,
+      "name": "Back Tripped Kick",
+      "sourceName": "Back Tripped Kick",
+      "row": 36,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 7,
+      "name": "Back Ura",
+      "sourceName": "Back Ura",
+      "row": 21,
+      "feint": 6.0,
+      "impact": 12.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 8,
+      "name": "Backfall Strike",
+      "sourceName": "Backfall Strike",
+      "row": 35,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 9,
+      "name": "Bending Palm",
+      "sourceName": "Bending Palm",
+      "row": 100,
+      "feint": 13.0,
+      "impact": 18.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 11,
+      "name": "Body Blow",
+      "sourceName": "Body Blow",
+      "row": 98,
+      "feint": 12.0,
+      "impact": 18.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 12,
+      "name": "Bounce Knee",
+      "sourceName": "Bounce Knee",
+      "row": 90,
+      "feint": 12.0,
+      "impact": 16.0,
+      "gapMin": 4.0,
+      "gapMax": 4.0
+    },
+    {
+      "id": 14,
+      "name": "Charged Haymaker",
+      "sourceName": "Charged Haymaker",
+      "row": 137,
+      "feint": 12.0,
+      "impact": 22.0,
+      "gapMin": 10.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 15,
+      "name": "Chin Palm",
+      "sourceName": "Chin Palm",
+      "row": 23,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 16,
+      "name": "Cleaver Blow",
+      "sourceName": "Cleaver Blow",
+      "row": 87,
+      "feint": 10.0,
+      "impact": 17.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 17,
+      "name": "Collar Chop",
+      "sourceName": "Collar Chop",
+      "row": 150,
+      "feint": 13.0,
+      "impact": 24.0,
+      "gapMin": 11.0,
+      "gapMax": 12.0
+    },
+    {
+      "id": 18,
+      "name": "Cross Punch",
+      "sourceName": "Cross Punch",
+      "row": 66,
+      "feint": 9.0,
+      "impact": 15.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 19,
+      "name": "Crouching Elbow",
+      "sourceName": "Crouching Elbow",
+      "row": 37,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 20,
+      "name": "Crushing Palm",
+      "sourceName": "Crushing Palm",
+      "row": 85,
+      "feint": 10.0,
+      "impact": 16.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 21,
+      "name": "Curled Up Uppercut",
+      "sourceName": "Curled Uppercut",
+      "row": 75,
+      "feint": 9.0,
+      "impact": 16.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 23,
+      "name": "Donkey Slap",
+      "sourceName": "Donkey Slap",
+      "row": 64,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 24,
+      "name": "Double Fist Stretch",
+      "sourceName": "Double Fist Stretch",
+      "row": 61,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 25,
+      "name": "Double Palm",
+      "sourceName": "Double Palm",
+      "row": 57,
+      "feint": 8.0,
+      "impact": 14.0,
+      "gapMin": 6.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 26,
+      "name": "Double Spike Kick",
+      "sourceName": "Double Spike Kick",
+      "row": 67,
+      "feint": 9.0,
+      "impact": 14.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 27,
+      "name": "Double Wata",
+      "sourceName": "Double Wata",
+      "row": 60,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 28,
+      "name": "Drunk Crane",
+      "sourceName": "Drunk Crane",
+      "row": 27,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 29,
+      "name": "Drunk Stomp",
+      "sourceName": "Drunk Stomp",
+      "row": 58,
+      "feint": 8.0,
+      "impact": 14.0,
+      "gapMin": 6.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 30,
+      "name": "Drunken Paw",
+      "sourceName": "Drunken Paw",
+      "row": 133,
+      "feint": 12.0,
+      "impact": 21.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 31,
+      "name": "Drunken Smash",
+      "sourceName": "Drunken Smash",
+      "row": 121,
+      "feint": 10.0,
+      "impact": 21.0,
+      "gapMin": 11.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 32,
+      "name": "Dwit Chagi",
+      "sourceName": "Dwit Chagi",
+      "row": 78,
+      "feint": 10.0,
+      "impact": 15.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 33,
+      "name": "Elbow Stumble",
+      "sourceName": "Elbow Stumble",
+      "row": 43,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 34,
+      "name": "Eye Poke",
+      "sourceName": "Eye Poke",
+      "row": 72,
+      "feint": 7.0,
+      "impact": 15.0,
+      "gapMin": 8.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 35,
+      "name": "Face Backfist",
+      "sourceName": "Face Back Fist",
+      "row": 99,
+      "feint": 12.0,
+      "impact": 18.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 36,
+      "name": "Falcon Punch",
+      "sourceName": "Falcon Punch",
+      "row": 139,
+      "feint": 13.0,
+      "impact": 22.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 38,
+      "name": "Fast Cross",
+      "sourceName": "Fast Cross",
+      "row": 32,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 40,
+      "name": "Fast Punch",
+      "sourceName": "Fast Punch",
+      "row": 54,
+      "feint": 7.0,
+      "impact": 14.0,
+      "gapMin": 7.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 41,
+      "name": "Fencing Punch",
+      "sourceName": "Fencing Punch",
+      "row": 46,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 42,
+      "name": "Foot Slap",
+      "sourceName": "Foot Slap",
+      "row": 42,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 43,
+      "name": "Front Kick",
+      "sourceName": "Front Kick",
+      "row": 124,
+      "feint": 12.0,
+      "impact": 20.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 44,
+      "name": "Front Sweep",
+      "sourceName": "Front Sweep",
+      "row": 76,
+      "feint": 10.0,
+      "impact": 16.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 45,
+      "name": "Furious Uppercut",
+      "sourceName": "Furious Uppercut",
+      "row": 140,
+      "feint": 16.0,
+      "impact": 23.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 46,
+      "name": "Grab Punch",
+      "sourceName": "Grab Punch",
+      "row": 129,
+      "feint": 9.0,
+      "impact": 21.0,
+      "gapMin": 12.0,
+      "gapMax": 12.0
+    },
+    {
+      "id": 47,
+      "name": "Gut Punch",
+      "sourceName": "Gut Punch",
+      "row": 24,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 48,
+      "name": "Guts Punch",
+      "sourceName": "Guts Punch",
+      "row": 120,
+      "feint": 10.0,
+      "impact": 21.0,
+      "gapMin": 11.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 49,
+      "name": "Hadrunken",
+      "sourceName": "Hadrunken",
+      "row": 132,
+      "feint": 11.0,
+      "impact": 21.0,
+      "gapMin": 10.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 50,
+      "name": "Hammer Kick",
+      "sourceName": "Hammer Kick",
+      "row": 122,
+      "feint": 12.0,
+      "impact": 21.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 51,
+      "name": "Handstand Kick",
+      "sourceName": "Handstand Kick",
+      "row": 73,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 52,
+      "name": "Heel to Knee",
+      "sourceName": "Heel to Knee",
+      "row": 18,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 53,
+      "name": "Hook",
+      "sourceName": "Hook",
+      "row": 40,
+      "feint": 6.0,
+      "impact": 13.0,
+      "gapMin": 7.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 54,
+      "name": "Horse Kick",
+      "sourceName": "Horse Kick",
+      "row": 143,
+      "feint": 14.0,
+      "impact": 23.0,
+      "gapMin": 9.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 55,
+      "name": "Illusion Twist Kick",
+      "sourceName": "Illusion Twist Kick",
+      "row": 109,
+      "feint": 13.0,
+      "impact": 19.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 56,
+      "name": "Inside Kick",
+      "sourceName": "Inside Kick",
+      "row": 31,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 58,
+      "name": "Jackhammer Punch",
+      "sourceName": "Jackhammer Punch",
+      "row": 94,
+      "feint": 11.0,
+      "impact": 17.0,
+      "gapMin": 6.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 59,
+      "name": "Jar Bash",
+      "sourceName": "Jar Bash",
+      "row": 55,
+      "feint": 7.0,
+      "impact": 15.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 60,
+      "name": "Jump Out Elbow",
+      "sourceName": "Jump Out Elbow",
+      "row": 134,
+      "feint": 13.0,
+      "impact": 21.0,
+      "gapMin": 8.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 61,
+      "name": "Jumped Light Kick",
+      "sourceName": "Jumped Light Kick",
+      "row": 16,
+      "feint": 6.0,
+      "impact": 13.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 62,
+      "name": "Jumped Spin kick",
+      "sourceName": "Jumped Spin Kick",
+      "row": 146,
+      "feint": 15.0,
+      "impact": 24.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 63,
+      "name": "Jumping Risekick",
+      "sourceName": "Jumping Rise Kick",
+      "row": 84,
+      "feint": 8.0,
+      "impact": 17.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 64,
+      "name": "Knee Strike",
+      "sourceName": "Knee Strike",
+      "row": 118,
+      "feint": 10.0,
+      "impact": 20.0,
+      "gapMin": 10.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 66,
+      "name": "Leg Breaker",
+      "sourceName": "Leg Breaker",
+      "row": 106,
+      "feint": 12.0,
+      "impact": 19.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 67,
+      "name": "Light Sidekick",
+      "sourceName": "Light Side Kick",
+      "row": 74,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 68,
+      "name": "Liver Knee",
+      "sourceName": "Liver Knee",
+      "row": 89,
+      "feint": 11.0,
+      "impact": 17.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 69,
+      "name": "Low Backfist",
+      "sourceName": "Low Back Fist",
+      "row": 29,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 70,
+      "name": "Low Kick",
+      "sourceName": "Low Kick",
+      "row": 56,
+      "feint": 7.0,
+      "impact": 15.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 71,
+      "name": "Low Spin Heel",
+      "sourceName": "Low Spin Heel",
+      "row": 107,
+      "feint": 12.0,
+      "impact": 19.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 73,
+      "name": "Meia Lua",
+      "sourceName": "MeiaLua",
+      "row": 105,
+      "feint": 11.0,
+      "impact": 18.0,
+      "gapMin": 7.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 74,
+      "name": "Mill Punch",
+      "sourceName": "Mill Punch",
+      "row": 59,
+      "feint": 8.0,
+      "impact": 14.0,
+      "gapMin": 6.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 75,
+      "name": "One Inch Punch",
+      "sourceName": "One Inch Punch",
+      "row": 149,
+      "feint": 12.0,
+      "impact": 24.0,
+      "gapMin": 12.0,
+      "gapMax": 13.0
+    },
+    {
+      "id": 76,
+      "name": "Outward Kick",
+      "sourceName": "Outward Kick",
+      "row": 33,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 77,
+      "name": "Parry & Strike",
+      "sourceName": "Parry & Strike",
+      "row": 48,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 78,
+      "name": "Plexus Elbow",
+      "sourceName": "Plexus Elbow",
+      "row": 119,
+      "feint": 10.0,
+      "impact": 21.0,
+      "gapMin": 11.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 79,
+      "name": "Power Mawashi",
+      "sourceName": "Power Mawashi",
+      "row": 112,
+      "feint": 10.0,
+      "impact": 20.0,
+      "gapMin": 10.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 80,
+      "name": "Pulmonary Palm",
+      "sourceName": "Pulmonary Palm",
+      "row": 97,
+      "feint": 12.0,
+      "impact": 18.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 81,
+      "name": "Pushed Back Kick",
+      "sourceName": "Pushed Back Kick",
+      "row": 113,
+      "feint": 13.0,
+      "impact": 20.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 82,
+      "name": "Pushed Elbow",
+      "sourceName": "Pushed Elbow",
+      "row": 62,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 83,
+      "name": "Rabbit Punch",
+      "sourceName": "Rabbit Punch",
+      "row": 25,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 84,
+      "name": "Reaching Maegeri",
+      "sourceName": "Reaching Maegeri",
+      "row": 47,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 85,
+      "name": "Reaching Mawashi",
+      "sourceName": "Reaching Mawashi",
+      "row": 79,
+      "feint": 10.0,
+      "impact": 15.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 86,
+      "name": "Rising Kick",
+      "sourceName": "Rising Kick",
+      "row": 80,
+      "feint": 10.0,
+      "impact": 15.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 87,
+      "name": "Roll Back Fist",
+      "sourceName": "Roll Back Fist",
+      "row": 88,
+      "feint": 11.0,
+      "impact": 17.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 88,
+      "name": "Roll Punch",
+      "sourceName": "Roll Punch",
+      "row": 95,
+      "feint": 11.0,
+      "impact": 17.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 89,
+      "name": "Roll Uppercut",
+      "sourceName": "Roll Uppercut",
+      "row": 114,
+      "feint": 14.0,
+      "impact": 20.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 90,
+      "name": "Run-up Strike",
+      "sourceName": "Run-up Strike",
+      "row": 131,
+      "feint": 11.0,
+      "impact": 21.0,
+      "gapMin": 10.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 91,
+      "name": "Scissor Kick",
+      "sourceName": "Scissor Kick",
+      "row": 77,
+      "feint": 10.0,
+      "impact": 16.0,
+      "gapMin": 6.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 92,
+      "name": "Side Kick",
+      "sourceName": "Side Kick",
+      "row": 96,
+      "feint": 11.0,
+      "impact": 17.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 93,
+      "name": "Slap Kick",
+      "sourceName": "Slap Kick",
+      "row": 108,
+      "feint": 12.0,
+      "impact": 19.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 94,
+      "name": "Soto-uke",
+      "sourceName": "Soto-Uke",
+      "row": 26,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 95,
+      "name": "Spin Back Fist",
+      "sourceName": "Spin Back Fist",
+      "row": 51,
+      "feint": 10.0,
+      "impact": 14.0,
+      "gapMin": 4.0,
+      "gapMax": 4.0
+    },
+    {
+      "id": 96,
+      "name": "Spin Elbow",
+      "sourceName": "Spin Elbow",
+      "row": 14,
+      "feint": 6.0,
+      "impact": 14.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 97,
+      "name": "Spinning Flute Swing",
+      "sourceName": "Flute Swing",
+      "row": 117,
+      "feint": 9.0,
+      "impact": 21.0,
+      "gapMin": 12.0,
+      "gapMax": 12.0
+    },
+    {
+      "id": 98,
+      "name": "Spinning High Kick",
+      "sourceName": "Spinning High Kick",
+      "row": 138,
+      "feint": 12.0,
+      "impact": 23.0,
+      "gapMin": 11.0,
+      "gapMax": 11.0
+    },
+    {
+      "id": 99,
+      "name": "Spinning Wide Hook",
+      "sourceName": "Spinning Wide Hook",
+      "row": 145,
+      "feint": 15.0,
+      "impact": 24.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 100,
+      "name": "Spiral Back Punch",
+      "sourceName": "Spiral Back Punch",
+      "row": 104,
+      "feint": 10.0,
+      "impact": 18.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 101,
+      "name": "Spiral Palm",
+      "sourceName": "Spiral Palm",
+      "row": 151,
+      "feint": 13.0,
+      "impact": 25.0,
+      "gapMin": 12.0,
+      "gapMax": 12.0
+    },
+    {
+      "id": 102,
+      "name": "Straight Punch",
+      "sourceName": "Straight Punch",
+      "row": 41,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 103,
+      "name": "Stretch Out Hook",
+      "sourceName": "Stretch-Out Hook",
+      "row": 34,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 104,
+      "name": "Surging Palm",
+      "sourceName": "Surging Palm",
+      "row": 125,
+      "feint": 12.0,
+      "impact": 20.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 105,
+      "name": "Switch Kick",
+      "sourceName": "Switch Kick",
+      "row": 44,
+      "feint": 8.0,
+      "impact": 13.0,
+      "gapMin": 5.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 106,
+      "name": "Temple Knock",
+      "sourceName": "Temple Knock",
+      "row": 30,
+      "feint": 7.0,
+      "impact": 13.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 107,
+      "name": "Tetsuzanko",
+      "sourceName": "Tetsuzanko",
+      "row": 103,
+      "feint": 10.0,
+      "impact": 18.0,
+      "gapMin": 8.0,
+      "gapMax": 8.0
+    },
+    {
+      "id": 108,
+      "name": "Tripped Kick",
+      "sourceName": "Tripped Kick",
+      "row": 69,
+      "feint": 10.0,
+      "impact": 14.0,
+      "gapMin": 4.0,
+      "gapMax": 4.0
+    },
+    {
+      "id": 109,
+      "name": "Twist Back Kick",
+      "sourceName": "Twist Back Kick",
+      "row": 81,
+      "feint": 10.0,
+      "impact": 16.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 110,
+      "name": "Twist Parry Strike",
+      "sourceName": "Twist Parry Strike",
+      "row": 126,
+      "feint": 12.0,
+      "impact": 21.0,
+      "gapMin": 9.0,
+      "gapMax": 9.0
+    },
+    {
+      "id": 111,
+      "name": "Underknee kick",
+      "sourceName": "Underknee Kick",
+      "row": 50,
+      "feint": 9.0,
+      "impact": 13.0,
+      "gapMin": 4.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 112,
+      "name": "Upper Backfist",
+      "sourceName": "Upper Back Fist",
+      "row": 45,
+      "feint": 8.0,
+      "impact": 14.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 113,
+      "name": "Upper Elbow",
+      "sourceName": "Upper Elbow",
+      "row": 144,
+      "feint": 14.0,
+      "impact": 24.0,
+      "gapMin": 10.0,
+      "gapMax": 10.0
+    },
+    {
+      "id": 114,
+      "name": "Uraken",
+      "sourceName": "Uraken",
+      "row": 28,
+      "feint": 7.0,
+      "impact": 12.0,
+      "gapMin": 5.0,
+      "gapMax": 5.0
+    },
+    {
+      "id": 115,
+      "name": "Uramawashi",
+      "sourceName": "Uramawashi",
+      "row": 49,
+      "feint": 8.0,
+      "impact": 14.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 116,
+      "name": "Wallop Blow",
+      "sourceName": "Wallop Blow",
+      "row": 68,
+      "feint": 9.0,
+      "impact": 15.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 117,
+      "name": "Whirlwind Double Punch",
+      "sourceName": "Whirlwind Double Punch",
+      "row": 86,
+      "feint": 10.0,
+      "impact": 16.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 118,
+      "name": "Winged Back Kick",
+      "sourceName": "Winged Back Kick",
+      "row": 63,
+      "feint": 8.0,
+      "impact": 15.0,
+      "gapMin": 7.0,
+      "gapMax": 7.0
+    },
+    {
+      "id": 119,
+      "name": "Wobble Low Kick",
+      "sourceName": "Wobble Low Kick",
+      "row": 22,
+      "feint": 6.0,
+      "impact": 12.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 120,
+      "name": "Wrist Jab",
+      "sourceName": "Wrist Jab",
+      "row": 15,
+      "feint": 6.0,
+      "impact": 12.0,
+      "gapMin": 6.0,
+      "gapMax": 6.0
+    },
+    {
+      "id": 121,
+      "name": "Reverse Elbow Strike",
+      "sourceName": "Reverse Elbow Strike",
+      "row": 65,
+      "feint": 8,
+      "impact": 15,
+      "gapMin": 7,
+      "gapMax": 7,
+      "conditionalRoute": true
+    }
+  ]
+}

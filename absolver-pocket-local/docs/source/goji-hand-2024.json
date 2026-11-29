@@ -1,0 +1,1756 @@
+{
+  "url": "https://docs.google.com/spreadsheets/d/1cja5e1so1KRqfnHly8HXohj0I92ZC9UG784YmQ-7kZ0/edit",
+  "sheet": "Hand",
+  "modifiedAt": "2024-04-19",
+  "measuredFps": 60,
+  "moves": [
+    {
+      "id": 0,
+      "name": "360 Tornado Kick",
+      "sourceName": "360 Tornado Kick",
+      "sheet": "Hand",
+      "row": 159,
+      "measurements": {
+        "fps": 60,
+        "impact": 43.0,
+        "feintPoint": 21.0,
+        "feintToImpact": 22.0,
+        "healthRemovedAt": 37.0
+      }
+    },
+    {
+      "id": 1,
+      "name": "Ankle Stamp",
+      "sourceName": "Ankle Stamp",
+      "sheet": "Hand",
+      "row": 41,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 14.0
+      },
+      "notes": [
+        "Goji marks visible health-loss timing uncertain."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Axe Kick",
+      "sourceName": "Axe Kick",
+      "sheet": "Hand",
+      "row": 148,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 23.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 3,
+      "name": "Back Fist",
+      "sourceName": "Back Fist",
+      "sheet": "Hand",
+      "row": 121,
+      "measurements": {
+        "fps": 60,
+        "impact": 35.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 28.0
+      }
+    },
+    {
+      "id": 4,
+      "name": "Back Hop Wrist",
+      "sourceName": "Back Hop Wrist",
+      "sheet": "Hand",
+      "row": 35,
+      "measurements": {
+        "fps": 60,
+        "impact": 21.0,
+        "feintPoint": 11.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 14.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 5,
+      "name": "Back Tripped Kick",
+      "sourceName": "Back Tripped Kick",
+      "sheet": "Hand",
+      "row": 58,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 6,
+      "name": "Back Turn Wrist",
+      "sourceName": "Back Turn Wrist",
+      "sheet": "Hand",
+      "row": 34,
+      "measurements": {
+        "fps": 60,
+        "impact": 21.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 7,
+      "name": "Back Ura",
+      "sourceName": "Back Ura",
+      "sheet": "Hand",
+      "row": 47,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 8,
+      "name": "Backfall Strike",
+      "sourceName": "Backfall Strike",
+      "sheet": "Hand",
+      "row": 56,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 9,
+      "name": "Bending Palm",
+      "sourceName": "Bending Palm",
+      "sheet": "Hand",
+      "row": 122,
+      "measurements": {
+        "fps": 60,
+        "impact": 35.0,
+        "feintPoint": 23.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 28.0
+      },
+      "notes": [
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 97."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Blink Punch",
+      "sourceName": "Blink Punch",
+      "sheet": "Hand",
+      "row": 33,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 11.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 14.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 11,
+      "name": "Body Blow",
+      "sourceName": "Body Blow",
+      "sheet": "Hand",
+      "row": 124,
+      "measurements": {
+        "fps": 60,
+        "impact": 35.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 29.0
+      }
+    },
+    {
+      "id": 12,
+      "name": "Bounce Knee",
+      "sourceName": "Bounce Knee",
+      "sheet": "Hand",
+      "row": 112,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 8.0,
+        "healthRemovedAt": 25.0
+      },
+      "notes": [
+        "The source gives 15.5F for contact. Its feint point plus the remaining time totals 16F at 30 FPS. Both readings need a retest.",
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 86."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Calbot",
+      "sourceName": "Calbot",
+      "sheet": "Hand",
+      "row": 179,
+      "measurements": {
+        "fps": 60,
+        "impact": 27.0,
+        "healthRemovedAt": 20.0
+      },
+      "notes": [
+        "Goji supplies no numeric feint for Calbot."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Charged Haymaker",
+      "sourceName": "Charged Haymaker",
+      "sheet": "Hand",
+      "row": 163,
+      "measurements": {
+        "fps": 60,
+        "impact": 44.0,
+        "feintPoint": 23.0,
+        "feintToImpact": 21.0,
+        "healthRemovedAt": 37.0
+      }
+    },
+    {
+      "id": 15,
+      "name": "Chin Palm",
+      "sourceName": "Chin Palm",
+      "sheet": "Hand",
+      "row": 50,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 16,
+      "name": "Cleaver Blow",
+      "sourceName": "Cleaver Blow",
+      "sheet": "Hand",
+      "row": 115,
+      "measurements": {
+        "fps": 60,
+        "impact": 34.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 27.0
+      }
+    },
+    {
+      "id": 17,
+      "name": "Collar Chop",
+      "sourceName": "Collar Chop",
+      "sheet": "Hand",
+      "row": 175,
+      "measurements": {
+        "fps": 60,
+        "impact": 48.0,
+        "feintPoint": 25.0,
+        "feintToImpact": 23.0,
+        "healthRemovedAt": 41.0
+      }
+    },
+    {
+      "id": 18,
+      "name": "Cross Punch",
+      "sourceName": "Cross Punch",
+      "sheet": "Hand",
+      "row": 88,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 17.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 22.0
+      }
+    },
+    {
+      "id": 19,
+      "name": "Crouching Elbow",
+      "sourceName": "Crouching Elbow",
+      "sheet": "Hand",
+      "row": 60,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 20,
+      "name": "Crushing Palm",
+      "sourceName": "Crushing Palm",
+      "sheet": "Hand",
+      "row": 109,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 24.0
+      }
+    },
+    {
+      "id": 21,
+      "name": "Curled Up Uppercut",
+      "sourceName": "Curled Uppercut",
+      "sheet": "Hand",
+      "row": 103,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 18.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 24.0
+      }
+    },
+    {
+      "id": 22,
+      "name": "Direct Punch",
+      "sourceName": "Direct Punch",
+      "sheet": "Hand",
+      "row": 30,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 11.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 23,
+      "name": "Donkey Slap",
+      "sourceName": "Donkey Slap",
+      "sheet": "Hand",
+      "row": 92,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 24,
+      "name": "Double Fist Stretch",
+      "sourceName": "Double Fist Stretch",
+      "sheet": "Hand",
+      "row": 87,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 22.0
+      }
+    },
+    {
+      "id": 25,
+      "name": "Double Palm",
+      "sourceName": "Double Palm",
+      "sheet": "Hand",
+      "row": 80,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 26,
+      "name": "Double Spike Kick",
+      "sourceName": "Double Spike Kick",
+      "sheet": "Hand",
+      "row": 81,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 18.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 27,
+      "name": "Double Wata",
+      "sourceName": "Double Wata",
+      "sheet": "Hand",
+      "row": 86,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 22.0
+      }
+    },
+    {
+      "id": 28,
+      "name": "Drunk Crane",
+      "sourceName": "Drunk Crane",
+      "sheet": "Hand",
+      "row": 46,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 29,
+      "name": "Drunk Stomp",
+      "sourceName": "Drunk Stomp",
+      "sheet": "Hand",
+      "row": 82,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 30,
+      "name": "Drunken Paw",
+      "sourceName": "Drunken Paw",
+      "sheet": "Hand",
+      "row": 158,
+      "measurements": {
+        "fps": 60,
+        "impact": 42.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 36.0
+      }
+    },
+    {
+      "id": 31,
+      "name": "Drunken Smash",
+      "sourceName": "Drunken Smash",
+      "sheet": "Hand",
+      "row": 150,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 21.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 32,
+      "name": "Dwit Chagi",
+      "sourceName": "Dwit Chagi",
+      "sheet": "Hand",
+      "row": 97,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 33,
+      "name": "Elbow Stumble",
+      "sourceName": "Elbow Stumble",
+      "sheet": "Hand",
+      "row": 66,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 34,
+      "name": "Eye Poke",
+      "sourceName": "Eye Poke",
+      "sheet": "Hand",
+      "row": 98,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 17.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 35,
+      "name": "Face Backfist",
+      "sourceName": "Face Back Fist",
+      "sheet": "Hand",
+      "row": 125,
+      "measurements": {
+        "fps": 60,
+        "impact": 35.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 29.0
+      }
+    },
+    {
+      "id": 36,
+      "name": "Falcon Punch",
+      "sourceName": "Falcon Punch",
+      "sheet": "Hand",
+      "row": 162,
+      "measurements": {
+        "fps": 60,
+        "impact": 44.0,
+        "feintPoint": 26.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 37.0
+      }
+    },
+    {
+      "id": 37,
+      "name": "Fast Back Fist",
+      "sourceName": "Fast Back Fist",
+      "sheet": "Hand",
+      "row": 32,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 9.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 38,
+      "name": "Fast Cross",
+      "sourceName": "Fast Cross",
+      "sheet": "Hand",
+      "row": 61,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 39,
+      "name": "Fast Elbow",
+      "sourceName": "Fast Elbow",
+      "sheet": "Hand",
+      "row": 36,
+      "measurements": {
+        "fps": 60,
+        "impact": 21.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 14.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 40,
+      "name": "Fast Punch",
+      "sourceName": "Fast Punch",
+      "sheet": "Hand",
+      "row": 79,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 41,
+      "name": "Fencing Punch",
+      "sourceName": "Fencing Punch",
+      "sheet": "Hand",
+      "row": 68,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 42,
+      "name": "Foot Slap",
+      "sourceName": "Foot Slap",
+      "sheet": "Hand",
+      "row": 70,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 43,
+      "name": "Front Kick",
+      "sourceName": "Front Kick",
+      "sheet": "Hand",
+      "row": 142,
+      "measurements": {
+        "fps": 60,
+        "impact": 40.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 16.0,
+        "healthRemovedAt": 33.0
+      }
+    },
+    {
+      "id": 44,
+      "name": "Front Sweep",
+      "sourceName": "Front Sweep",
+      "sheet": "Hand",
+      "row": 104,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 19.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 25.0
+      }
+    },
+    {
+      "id": 45,
+      "name": "Furious Uppercut",
+      "sourceName": "Furious Uppercut",
+      "sheet": "Hand",
+      "row": 164,
+      "measurements": {
+        "fps": 60,
+        "impact": 45.0,
+        "feintPoint": 32.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 39.0
+      }
+    },
+    {
+      "id": 46,
+      "name": "Grab Punch",
+      "sourceName": "Grab Punch",
+      "sheet": "Hand",
+      "row": 154,
+      "measurements": {
+        "fps": 60,
+        "impact": 42.0,
+        "feintPoint": 18.0,
+        "feintToImpact": 24.0,
+        "healthRemovedAt": 35.0
+      }
+    },
+    {
+      "id": 47,
+      "name": "Gut Punch",
+      "sourceName": "Gut Punch",
+      "sheet": "Hand",
+      "row": 51,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 48,
+      "name": "Guts Punch",
+      "sourceName": "Guts Punch",
+      "sheet": "Hand",
+      "row": 149,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 17.0,
+        "healthRemovedAt": 34.0
+      },
+      "notes": [
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 124."
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Hadrunken",
+      "sourceName": "Hadrunken",
+      "sheet": "Hand",
+      "row": 156,
+      "measurements": {
+        "fps": 60,
+        "impact": 42.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 20.0,
+        "healthRemovedAt": 35.0
+      }
+    },
+    {
+      "id": 50,
+      "name": "Hammer Kick",
+      "sourceName": "Hammer Kick",
+      "sheet": "Hand",
+      "row": 146,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 23.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 51,
+      "name": "Handstand Kick",
+      "sourceName": "Handstand Kick",
+      "sheet": "Hand",
+      "row": 101,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 52,
+      "name": "Heel to Knee",
+      "sourceName": "Heel to Knee",
+      "sheet": "Hand",
+      "row": 40,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 10.0
+      },
+      "notes": [
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 16.",
+        "Goji marks visible health-loss timing uncertain."
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Hook",
+      "sourceName": "Hook",
+      "sheet": "Hand",
+      "row": 65,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 19.0
+      },
+      "notes": [
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 40."
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Horse Kick",
+      "sourceName": "Horse Kick",
+      "sheet": "Hand",
+      "row": 168,
+      "measurements": {
+        "fps": 60,
+        "impact": 46.0,
+        "feintPoint": 27.0,
+        "feintToImpact": 19.0,
+        "healthRemovedAt": 39.0
+      }
+    },
+    {
+      "id": 55,
+      "name": "Illusion Twist Kick",
+      "sourceName": "Illusion Twist Kick",
+      "sheet": "Hand",
+      "row": 133,
+      "measurements": {
+        "fps": 60,
+        "impact": 37.0,
+        "feintPoint": 26.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 31.0
+      }
+    },
+    {
+      "id": 56,
+      "name": "Inside Kick",
+      "sourceName": "Inside Kick",
+      "sheet": "Hand",
+      "row": 59,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 57,
+      "name": "Jab Punch",
+      "sourceName": "Jab Punch",
+      "sheet": "Hand",
+      "row": 29,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 11.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 58,
+      "name": "Jackhammer Punch",
+      "sourceName": "Jackhammer Punch",
+      "sheet": "Hand",
+      "row": 120,
+      "measurements": {
+        "fps": 60,
+        "impact": 34.0,
+        "feintPoint": 21.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 28.0
+      }
+    },
+    {
+      "id": 59,
+      "name": "Jar Bash",
+      "sourceName": "Jar Bash",
+      "sheet": "Hand",
+      "row": 85,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 22.0
+      }
+    },
+    {
+      "id": 60,
+      "name": "Jump Out Elbow",
+      "sourceName": "Jump Out Elbow",
+      "sheet": "Hand",
+      "row": 157,
+      "measurements": {
+        "fps": 60,
+        "impact": 42.0,
+        "feintPoint": 25.0,
+        "feintToImpact": 17.0,
+        "healthRemovedAt": 36.0
+      }
+    },
+    {
+      "id": 61,
+      "name": "Jumped Light Kick",
+      "sourceName": "Jumped Light Kick",
+      "sheet": "Hand",
+      "row": 42,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 14.0
+      },
+      "notes": [
+        "Goji marks visible health-loss timing uncertain."
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Jumped Spin kick",
+      "sourceName": "Jumped Spin Kick",
+      "sheet": "Hand",
+      "row": 171,
+      "measurements": {
+        "fps": 60,
+        "impact": 47.0,
+        "feintPoint": 29.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 41.0
+      }
+    },
+    {
+      "id": 63,
+      "name": "Jumping Risekick",
+      "sourceName": "Jumping Rise Kick",
+      "sheet": "Hand",
+      "row": 114,
+      "measurements": {
+        "fps": 60,
+        "impact": 33.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 17.0,
+        "healthRemovedAt": 26.0
+      }
+    },
+    {
+      "id": 64,
+      "name": "Knee Strike",
+      "sourceName": "Knee Strike",
+      "sheet": "Hand",
+      "row": 144,
+      "measurements": {
+        "fps": 60,
+        "impact": 40.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 20.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 65,
+      "name": "Knife Hand Strike",
+      "sourceName": "Knife Hand Strike",
+      "sheet": "Hand",
+      "row": 31,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 8.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 66,
+      "name": "Leg Breaker",
+      "sourceName": "Leg Breaker",
+      "sheet": "Hand",
+      "row": 131,
+      "measurements": {
+        "fps": 60,
+        "impact": 37.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 30.0
+      }
+    },
+    {
+      "id": 67,
+      "name": "Light Sidekick",
+      "sourceName": "Light Side Kick",
+      "sheet": "Hand",
+      "row": 102,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 24.0
+      }
+    },
+    {
+      "id": 68,
+      "name": "Liver Knee",
+      "sourceName": "Liver Knee",
+      "sheet": "Hand",
+      "row": 113,
+      "measurements": {
+        "fps": 60,
+        "impact": 33.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 26.0
+      }
+    },
+    {
+      "id": 69,
+      "name": "Low Backfist",
+      "sourceName": "Low Back Fist",
+      "sheet": "Hand",
+      "row": 49,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 70,
+      "name": "Low Kick",
+      "sourceName": "Low Kick",
+      "sheet": "Hand",
+      "row": 90,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 71,
+      "name": "Low Spin Heel",
+      "sourceName": "Low Spin Heel",
+      "sheet": "Hand",
+      "row": 132,
+      "measurements": {
+        "fps": 60,
+        "impact": 37.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 31.0
+      }
+    },
+    {
+      "id": 72,
+      "name": "Mawashi",
+      "sourceName": "Mawashi",
+      "sheet": "Hand",
+      "row": 28,
+      "measurements": {
+        "fps": 60,
+        "impact": 20.0,
+        "feintPoint": 10.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 13.0
+      },
+      "excluded": true
+    },
+    {
+      "id": 73,
+      "name": "Meia Lua",
+      "sourceName": "MeiaLua",
+      "sheet": "Hand",
+      "row": 130,
+      "measurements": {
+        "fps": 60,
+        "impact": 36.0,
+        "feintPoint": 21.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 30.0
+      }
+    },
+    {
+      "id": 74,
+      "name": "Mill Punch",
+      "sourceName": "Mill Punch",
+      "sheet": "Hand",
+      "row": 84,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 75,
+      "name": "One Inch Punch",
+      "sourceName": "One Inch Punch",
+      "sheet": "Hand",
+      "row": 174,
+      "measurements": {
+        "fps": 60,
+        "impact": 48.0,
+        "feintPoint": 23.0,
+        "feintToImpact": 25.0,
+        "healthRemovedAt": 41.0
+      }
+    },
+    {
+      "id": 76,
+      "name": "Outward Kick",
+      "sourceName": "Outward Kick",
+      "sheet": "Hand",
+      "row": 62,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 77,
+      "name": "Parry & Strike",
+      "sourceName": "Parry & Strike",
+      "sheet": "Hand",
+      "row": 71,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 78,
+      "name": "Plexus Elbow",
+      "sourceName": "Plexus Elbow",
+      "sheet": "Hand",
+      "row": 147,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 26.0,
+        "feintToImpact": 15.0,
+        "healthRemovedAt": 34.0
+      },
+      "notes": [
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 122."
+      ]
+    },
+    {
+      "id": 79,
+      "name": "Power Mawashi",
+      "sourceName": "Power Mawashi",
+      "sheet": "Hand",
+      "row": 139,
+      "measurements": {
+        "fps": 60,
+        "impact": 39.0,
+        "feintPoint": 19.0,
+        "feintToImpact": 20.0,
+        "healthRemovedAt": 33.0
+      }
+    },
+    {
+      "id": 80,
+      "name": "Pulmonary Palm",
+      "sourceName": "Pulmonary Palm",
+      "sheet": "Hand",
+      "row": 123,
+      "measurements": {
+        "fps": 60,
+        "impact": 35.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 29.0
+      }
+    },
+    {
+      "id": 81,
+      "name": "Pushed Back Kick",
+      "sourceName": "Pushed Back Kick",
+      "sheet": "Hand",
+      "row": 138,
+      "measurements": {
+        "fps": 60,
+        "impact": 39.0,
+        "feintPoint": 26.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 32.0
+      }
+    },
+    {
+      "id": 82,
+      "name": "Pushed Elbow",
+      "sourceName": "Pushed Elbow",
+      "sheet": "Hand",
+      "row": 89,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 22.0
+      }
+    },
+    {
+      "id": 83,
+      "name": "Rabbit Punch",
+      "sourceName": "Rabbit Punch",
+      "sheet": "Hand",
+      "row": 55,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 84,
+      "name": "Reaching Maegeri",
+      "sourceName": "Reaching Maegeri",
+      "sheet": "Hand",
+      "row": 69,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 85,
+      "name": "Reaching Mawashi",
+      "sourceName": "Reaching Mawashi",
+      "sheet": "Hand",
+      "row": 99,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 86,
+      "name": "Rising Kick",
+      "sourceName": "Rising Kick",
+      "sheet": "Hand",
+      "row": 100,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 87,
+      "name": "Roll Back Fist",
+      "sourceName": "Roll Back Fist",
+      "sheet": "Hand",
+      "row": 111,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 25.0
+      },
+      "notes": [
+        "The source gives 15.5F for contact. Its feint point plus the remaining time totals 16F at 30 FPS. Both readings need a retest.",
+        "The standalone Hand sheet revises the embedded Goji copy in j0ker’s workbook, row 87."
+      ]
+    },
+    {
+      "id": 88,
+      "name": "Roll Punch",
+      "sourceName": "Roll Punch",
+      "sheet": "Hand",
+      "row": 118,
+      "measurements": {
+        "fps": 60,
+        "impact": 34.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 27.0
+      }
+    },
+    {
+      "id": 89,
+      "name": "Roll Uppercut",
+      "sourceName": "Roll Uppercut",
+      "sheet": "Hand",
+      "row": 137,
+      "measurements": {
+        "fps": 60,
+        "impact": 39.0,
+        "feintPoint": 28.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 31.0
+      }
+    },
+    {
+      "id": 90,
+      "name": "Run-up Strike",
+      "sourceName": "Run-up Strike",
+      "sheet": "Hand",
+      "row": 155,
+      "measurements": {
+        "fps": 60,
+        "impact": 42.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 20.0,
+        "healthRemovedAt": 35.0
+      }
+    },
+    {
+      "id": 91,
+      "name": "Scissor Kick",
+      "sourceName": "Scissor Kick",
+      "sheet": "Hand",
+      "row": 106,
+      "measurements": {
+        "fps": 60,
+        "impact": 32.0,
+        "feintPoint": 19.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 25.0
+      }
+    },
+    {
+      "id": 92,
+      "name": "Side Kick",
+      "sourceName": "Side Kick",
+      "sheet": "Hand",
+      "row": 119,
+      "measurements": {
+        "fps": 60,
+        "impact": 34.0,
+        "feintPoint": 22.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 28.0
+      }
+    },
+    {
+      "id": 93,
+      "name": "Slap Kick",
+      "sourceName": "Slap Kick",
+      "sheet": "Hand",
+      "row": 134,
+      "measurements": {
+        "fps": 60,
+        "impact": 38.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 14.0,
+        "healthRemovedAt": 31.0
+      }
+    },
+    {
+      "id": 94,
+      "name": "Soto-uke",
+      "sourceName": "Soto-Uke",
+      "sheet": "Hand",
+      "row": 57,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 13.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 95,
+      "name": "Spin Back Fist",
+      "sourceName": "Spin Back Fist",
+      "sheet": "Hand",
+      "row": 74,
+      "measurements": {
+        "fps": 60,
+        "impact": 27.0,
+        "feintPoint": 19.0,
+        "feintToImpact": 8.0,
+        "healthRemovedAt": 20.0
+      }
+    },
+    {
+      "id": 96,
+      "name": "Spin Elbow",
+      "sourceName": "Spin Elbow",
+      "sheet": "Hand",
+      "row": 43,
+      "measurements": {
+        "fps": 60,
+        "impact": 27.0,
+        "feintPoint": 11.0,
+        "feintToImpact": 16.0
+      },
+      "notes": [
+        "Goji marks visible health-loss timing uncertain."
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Spinning Flute Swing",
+      "sourceName": "Flute Swing",
+      "sheet": "Hand",
+      "row": 151,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 18.0,
+        "feintToImpact": 23.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 98,
+      "name": "Spinning High Kick",
+      "sourceName": "Spinning High Kick",
+      "sheet": "Hand",
+      "row": 165,
+      "measurements": {
+        "fps": 60,
+        "impact": 46.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 22.0,
+        "healthRemovedAt": 39.0
+      }
+    },
+    {
+      "id": 99,
+      "name": "Spinning Wide Hook",
+      "sourceName": "Spinning Wide Hook",
+      "sheet": "Hand",
+      "row": 170,
+      "measurements": {
+        "fps": 60,
+        "impact": 47.0,
+        "feintPoint": 29.0,
+        "feintToImpact": 18.0,
+        "healthRemovedAt": 40.0
+      }
+    },
+    {
+      "id": 100,
+      "name": "Spiral Back Punch",
+      "sourceName": "Spiral Back Punch",
+      "sheet": "Hand",
+      "row": 129,
+      "measurements": {
+        "fps": 60,
+        "impact": 36.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 16.0,
+        "healthRemovedAt": 30.0
+      }
+    },
+    {
+      "id": 101,
+      "name": "Spiral Palm",
+      "sourceName": "Spiral Palm",
+      "sheet": "Hand",
+      "row": 176,
+      "measurements": {
+        "fps": 60,
+        "impact": 49.0,
+        "feintPoint": 25.0,
+        "feintToImpact": 24.0,
+        "healthRemovedAt": 42.0
+      }
+    },
+    {
+      "id": 102,
+      "name": "Straight Punch",
+      "sourceName": "Straight Punch",
+      "sheet": "Hand",
+      "row": 67,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 19.0
+      }
+    },
+    {
+      "id": 103,
+      "name": "Stretch Out Hook",
+      "sourceName": "Stretch-Out Hook",
+      "sheet": "Hand",
+      "row": 54,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 104,
+      "name": "Surging Palm",
+      "sourceName": "Surging Palm",
+      "sheet": "Hand",
+      "row": 143,
+      "measurements": {
+        "fps": 60,
+        "impact": 40.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 16.0,
+        "healthRemovedAt": 33.0
+      }
+    },
+    {
+      "id": 105,
+      "name": "Switch Kick",
+      "sourceName": "Switch Kick",
+      "sheet": "Hand",
+      "row": 72,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 20.0
+      }
+    },
+    {
+      "id": 106,
+      "name": "Temple Knock",
+      "sourceName": "Temple Knock",
+      "sheet": "Hand",
+      "row": 53,
+      "measurements": {
+        "fps": 60,
+        "impact": 25.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 107,
+      "name": "Tetsuzanko",
+      "sourceName": "Tetsuzanko",
+      "sheet": "Hand",
+      "row": 128,
+      "measurements": {
+        "fps": 60,
+        "impact": 36.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 16.0,
+        "healthRemovedAt": 29.0
+      }
+    },
+    {
+      "id": 108,
+      "name": "Tripped Kick",
+      "sourceName": "Tripped Kick",
+      "sheet": "Hand",
+      "row": 83,
+      "measurements": {
+        "fps": 60,
+        "impact": 28.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 8.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 109,
+      "name": "Twist Back Kick",
+      "sourceName": "Twist Back Kick",
+      "sheet": "Hand",
+      "row": 105,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 25.0
+      }
+    },
+    {
+      "id": 110,
+      "name": "Twist Parry Strike",
+      "sourceName": "Twist Parry Strike",
+      "sheet": "Hand",
+      "row": 145,
+      "measurements": {
+        "fps": 60,
+        "impact": 41.0,
+        "feintPoint": 24.0,
+        "feintToImpact": 17.0,
+        "healthRemovedAt": 34.0
+      }
+    },
+    {
+      "id": 111,
+      "name": "Underknee kick",
+      "sourceName": "Underknee Kick",
+      "sheet": "Hand",
+      "row": 73,
+      "measurements": {
+        "fps": 60,
+        "impact": 26.0,
+        "feintPoint": 17.0,
+        "feintToImpact": 9.0,
+        "healthRemovedAt": 20.0
+      }
+    },
+    {
+      "id": 112,
+      "name": "Upper Backfist",
+      "sourceName": "Upper Back Fist",
+      "sheet": "Hand",
+      "row": 75,
+      "measurements": {
+        "fps": 60,
+        "impact": 27.0,
+        "feintPoint": 15.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 113,
+      "name": "Upper Elbow",
+      "sourceName": "Upper Elbow",
+      "sheet": "Hand",
+      "row": 169,
+      "measurements": {
+        "fps": 60,
+        "impact": 47.0,
+        "feintPoint": 28.0,
+        "feintToImpact": 19.0,
+        "healthRemovedAt": 40.0
+      }
+    },
+    {
+      "id": 114,
+      "name": "Uraken",
+      "sourceName": "Uraken",
+      "sheet": "Hand",
+      "row": 48,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 14.0,
+        "feintToImpact": 10.0,
+        "healthRemovedAt": 17.0
+      }
+    },
+    {
+      "id": 115,
+      "name": "Uramawashi",
+      "sourceName": "Uramawashi",
+      "sheet": "Hand",
+      "row": 76,
+      "measurements": {
+        "fps": 60,
+        "impact": 27.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 21.0
+      }
+    },
+    {
+      "id": 116,
+      "name": "Wallop Blow",
+      "sourceName": "Wallop Blow",
+      "sheet": "Hand",
+      "row": 93,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 18.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 117,
+      "name": "Whirlwind Double Punch",
+      "sourceName": "Whirlwind Double Punch",
+      "sheet": "Hand",
+      "row": 110,
+      "measurements": {
+        "fps": 60,
+        "impact": 31.0,
+        "feintPoint": 20.0,
+        "feintToImpact": 11.0,
+        "healthRemovedAt": 25.0
+      }
+    },
+    {
+      "id": 118,
+      "name": "Winged Back Kick",
+      "sourceName": "Winged Back Kick",
+      "sheet": "Hand",
+      "row": 91,
+      "measurements": {
+        "fps": 60,
+        "impact": 29.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 13.0,
+        "healthRemovedAt": 23.0
+      }
+    },
+    {
+      "id": 119,
+      "name": "Wobble Low Kick",
+      "sourceName": "Wobble Low Kick",
+      "sheet": "Hand",
+      "row": 52,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 12.0,
+        "healthRemovedAt": 18.0
+      }
+    },
+    {
+      "id": 120,
+      "name": "Wrist Jab",
+      "sourceName": "Wrist Jab",
+      "sheet": "Hand",
+      "row": 39,
+      "measurements": {
+        "fps": 60,
+        "impact": 24.0,
+        "feintPoint": 12.0,
+        "feintToImpact": 12.0
+      },
+      "notes": [
+        "Goji marks visible health-loss timing uncertain."
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Reverse Elbow Strike",
+      "sourceName": "Reverse Elbow Strike",
+      "sheet": "Hand",
+      "row": 94,
+      "measurements": {
+        "fps": 60,
+        "impact": 30.0,
+        "feintPoint": 16.0,
+        "feintToImpact": 14.0
+      }
+    }
+  ]
+}

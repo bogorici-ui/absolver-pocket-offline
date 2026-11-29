@@ -1,0 +1,1637 @@
+{
+  "source": {
+    "kind": "owner-supplied in-game video",
+    "filename": "IMG_3220.mp4",
+    "suppliedBy": "Coovlen",
+    "suppliedOn": "2026-11-19",
+    "durationSeconds": 81.6,
+    "sha256": "7bceb0061cb30457f575986ede138c67573a4556f3b2b1a7b7b50b17c1def47d"
+  },
+  "scope": "Plus sword stats only: all 76 existing sword-only records. Back Thrust is also transcribed below, pending verification of the missing catalogue mechanics.",
+  "verification": "All 77 named panels were visually reviewed. OCR was cross-checked against the frames, including decimal points and negative block advantages. Timestamps are approximate positions of the reviewed frames.",
+  "interpretation": [
+    "Recorded startup and advantages are already in the app's 30 FPS convention; do not halve them.",
+    "The video supersedes earlier Plus sword startup, hit/block advantage, damage, range, stamina cost, impact on guard, attack type and target height.",
+    "Damage is the value shown for the recorded character, not a normalized base-damage measurement.",
+    "Existing stance transitions, hit directions, styles and special modifiers remain unchanged. Corrected names keep the same numeric IDs for saved-deck compatibility.",
+    "The November 19 sword update is Plus-only. Vanilla stats and the October 13 Plus bare-hand panel data remain unchanged.",
+    "Historical feint/contact values remain separate 60 FPS observations rendered at 30 FPS. The video does not provide new feint measurements."
+  ],
+  "moves": [
+    {
+      "id": 122,
+      "catalogueName": "Arc Slash",
+      "name": "Arc Slash",
+      "displayedName": "Arc Slash",
+      "timestampSeconds": 73.23,
+      "damage": 120.1,
+      "range": 2.5,
+      "staminaCost": 16.0,
+      "staminaDamage": 50.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 123,
+      "catalogueName": "Body Slicing",
+      "name": "Body Slicing",
+      "displayedName": "Body Slicing",
+      "timestampSeconds": 51.73,
+      "damage": 150.4,
+      "range": 3.1,
+      "staminaCost": 22.2,
+      "staminaDamage": 150.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 14
+        }
+      }
+    },
+    {
+      "id": 124,
+      "catalogueName": "Buchinmo",
+      "name": "Buchinmo",
+      "displayedName": "Buchinmo",
+      "timestampSeconds": 27.73,
+      "damage": 128.9,
+      "range": 2.8,
+      "staminaCost": 20.4,
+      "staminaDamage": 65.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 9,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 125,
+      "catalogueName": "Kitsueno Cut",
+      "name": "Chest Stab",
+      "displayedName": "Chest Stab",
+      "timestampSeconds": 6.73,
+      "damage": 79.1,
+      "range": 2.6,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "art": null,
+      "historicalTimings": {
+        "id": 125,
+        "name": "Chest Stab",
+        "sourceName": "Chest Stab",
+        "sheet": "Absolver + Sword from Goji",
+        "row": 6,
+        "measurements": {
+          "fps": 60,
+          "startup": 24.0,
+          "feintPoint": 13.0,
+          "feintToImpact": 11.0
+        }
+      },
+      "identityVerification": "Matched to the existing stable record using the video starting quadrant and style badge, with the catalogue stance and hit direction retained."
+    },
+    {
+      "id": 126,
+      "catalogueName": "Shifting Thrust",
+      "name": "Circular Slash",
+      "displayedName": "Circular Slash",
+      "timestampSeconds": 37.23,
+      "damage": 86.6,
+      "range": 2.8,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      },
+      "art": "/moves/circular-slash.png",
+      "historicalTimings": {
+        "id": 126,
+        "name": "Circular Slash",
+        "sourceName": "Circular Slash",
+        "sheet": "Absolver + Sword from Goji",
+        "row": 21,
+        "measurements": {
+          "fps": 60,
+          "startup": 26.0,
+          "feintPoint": 15.0,
+          "feintToImpact": 11.0
+        }
+      },
+      "identityVerification": "Matched to the existing stable record using the video starting quadrant and style badge, with the catalogue stance and hit direction retained."
+    },
+    {
+      "id": 127,
+      "catalogueName": "Corkscrew Thrust",
+      "name": "Corkscrew Thrust",
+      "displayedName": "Corkscrew Thrust",
+      "timestampSeconds": 40.23,
+      "damage": 71.3,
+      "range": 3.0,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 128,
+      "catalogueName": "Dash Slash",
+      "name": "Dash Slash",
+      "displayedName": "Dash Slash",
+      "timestampSeconds": 74.23,
+      "damage": 119.1,
+      "range": 3.4,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 129,
+      "catalogueName": "Digging Parry Elbow",
+      "name": "Digging Parry Elbow",
+      "displayedName": "Digging Parry Elbow",
+      "timestampSeconds": 49.73,
+      "damage": 154.6,
+      "range": 1.8,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 130,
+      "catalogueName": "Double Thrust",
+      "name": "Double Thrust",
+      "displayedName": "Double Thrust",
+      "timestampSeconds": 71.23,
+      "damage": 84.8,
+      "range": 2.3,
+      "staminaCost": 13.4,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 131,
+      "catalogueName": "Drop Slash",
+      "name": "Drop Slash",
+      "displayedName": "Drop Slash",
+      "timestampSeconds": 76.23,
+      "damage": 120.9,
+      "range": 2.7,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 12,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 132,
+      "catalogueName": "Kitsueno Cut",
+      "name": "Ducking Spike",
+      "displayedName": "Ducking Spike",
+      "timestampSeconds": 68.23,
+      "damage": 73.1,
+      "range": 2.1,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "art": "/moves/ducking-spike.png",
+      "historicalTimings": {
+        "id": 132,
+        "name": "Ducking Spike",
+        "sourceName": "Ducking Spike",
+        "sheet": "Absolver + Sword from Goji",
+        "row": 7,
+        "measurements": {
+          "fps": 60,
+          "startup": 24.0,
+          "feintPoint": 14.0,
+          "feintToImpact": 10.0
+        }
+      },
+      "identityVerification": "Matched to the existing stable record using the video starting quadrant and style badge, with the catalogue stance and hit direction retained."
+    },
+    {
+      "id": 133,
+      "catalogueName": "Duster Blow",
+      "name": "Duster Blow",
+      "displayedName": "Duster Blow",
+      "timestampSeconds": 55.73,
+      "damage": 69.2,
+      "range": 2.5,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 134,
+      "catalogueName": "Forward Lean Slash",
+      "name": "Forward Lean Slash",
+      "displayedName": "Forward Lean Slash",
+      "timestampSeconds": 78.23,
+      "damage": 179.2,
+      "range": 3.8,
+      "staminaCost": 21.3,
+      "staminaDamage": 90.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 13,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 135,
+      "catalogueName": "Front Stab",
+      "name": "Front Stab",
+      "displayedName": "Front Stab",
+      "timestampSeconds": 56.73,
+      "damage": 78.5,
+      "range": 2.8,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 136,
+      "catalogueName": "Gatotsu",
+      "name": "Gatotsu",
+      "displayedName": "Gatotsu",
+      "timestampSeconds": 25.23,
+      "damage": 112.9,
+      "range": 4.0,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 137,
+      "catalogueName": "Gokai Slash",
+      "name": "Gokai Slash",
+      "displayedName": "Gokai Slash",
+      "timestampSeconds": 59.73,
+      "damage": 98.9,
+      "range": 2.4,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 9,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 138,
+      "catalogueName": "Ground Swell Slash",
+      "name": "Ground Swell Slash",
+      "displayedName": "Ground Swell Slash",
+      "timestampSeconds": 63.23,
+      "damage": 133.2,
+      "range": 2.5,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 139,
+      "catalogueName": "Head Splitter",
+      "name": "Head Splitter",
+      "displayedName": "Head Splitter",
+      "timestampSeconds": 45.23,
+      "damage": 124.3,
+      "range": 2.6,
+      "staminaCost": 16.0,
+      "staminaDamage": 50.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 140,
+      "catalogueName": "Hook Slash",
+      "name": "Hook Slash",
+      "displayedName": "Hook Slash",
+      "timestampSeconds": 42.23,
+      "damage": 95.5,
+      "range": 2.4,
+      "staminaCost": 14.3,
+      "staminaDamage": 30,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 141,
+      "catalogueName": "Inward Slash",
+      "name": "Inward Slash",
+      "displayedName": "Inward Slash",
+      "timestampSeconds": 45.73,
+      "damage": 120.9,
+      "range": 3.0,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 142,
+      "catalogueName": "Keen Crouch",
+      "name": "Keen Crouch",
+      "displayedName": "Keen Crouch",
+      "timestampSeconds": 15.23,
+      "damage": 119.1,
+      "range": 2.3,
+      "staminaCost": 16.0,
+      "staminaDamage": 50.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 143,
+      "catalogueName": "Kitsueno Cut",
+      "name": "Kitsuneo Cut",
+      "displayedName": "Kitsuneo Cut",
+      "timestampSeconds": 33.73,
+      "damage": 82.0,
+      "range": 1.7,
+      "staminaCost": 12.6,
+      "staminaDamage": 25.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "historicalTimings": {
+        "id": 143,
+        "name": "Kitsuneo Cut",
+        "sourceName": "Kitsuneo Cut",
+        "sheet": "Absolver + Sword from Goji",
+        "row": 10,
+        "measurements": {
+          "fps": 60,
+          "startup": 24.0,
+          "feintPoint": 18.0,
+          "feintToImpact": 6.0
+        }
+      },
+      "identityVerification": "Matched to the existing stable record using the video starting quadrant and style badge, with the catalogue stance and hit direction retained."
+    },
+    {
+      "id": 144,
+      "catalogueName": "Leg Stroke",
+      "name": "Leg Stroke",
+      "displayedName": "Leg Stroke",
+      "timestampSeconds": 31.23,
+      "damage": 73.0,
+      "range": 2.7,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 145,
+      "catalogueName": "Light Swing Slash",
+      "name": "Light Swing Slash",
+      "displayedName": "Light Swing Slash",
+      "timestampSeconds": 2.23,
+      "damage": 73.4,
+      "range": 2.6,
+      "staminaCost": 12.6,
+      "staminaDamage": 15,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 146,
+      "catalogueName": "Light Thrust",
+      "name": "Light Thrust",
+      "displayedName": "Light Thrust",
+      "timestampSeconds": 41.23,
+      "damage": 75.9,
+      "range": 3.2,
+      "staminaCost": 14.3,
+      "staminaDamage": 40.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 147,
+      "catalogueName": "Limbo Thrust",
+      "name": "Limbo Thrust",
+      "displayedName": "Limbo Thrust",
+      "timestampSeconds": 57.73,
+      "damage": 90.2,
+      "range": 2.6,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 7,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 148,
+      "catalogueName": "Mill Slash",
+      "name": "Mill Slash",
+      "displayedName": "Mill Slash",
+      "timestampSeconds": 72.23,
+      "damage": 93.1,
+      "range": 2.5,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 149,
+      "catalogueName": "Neck Slash",
+      "name": "Neck Slash",
+      "displayedName": "Neck Slash",
+      "timestampSeconds": 8.23,
+      "damage": 77.6,
+      "range": 3.2,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 150,
+      "catalogueName": "Needle Point",
+      "name": "Needle Point",
+      "displayedName": "Needle Point",
+      "timestampSeconds": 68.73,
+      "damage": 79.9,
+      "range": 2.1,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 151,
+      "catalogueName": "Nose Stab",
+      "name": "Nose Stab",
+      "displayedName": "Nose Stab",
+      "timestampSeconds": 69.73,
+      "damage": 70.7,
+      "range": 2.9,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 152,
+      "catalogueName": "Obvious Slash",
+      "name": "Obvious Slash",
+      "displayedName": "Obvious Slash",
+      "timestampSeconds": 51.23,
+      "damage": 179.2,
+      "range": 3.2,
+      "staminaCost": 21.3,
+      "staminaDamage": 90.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 14,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 153,
+      "catalogueName": "One Handed Slash",
+      "name": "One Handed Slash",
+      "displayedName": "One Handed Slash",
+      "timestampSeconds": 35.73,
+      "damage": 83.1,
+      "range": 2.5,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 154,
+      "catalogueName": "Overhead Slash",
+      "name": "Overhead Slash",
+      "displayedName": "Overhead Slash",
+      "timestampSeconds": 48.73,
+      "damage": 124.9,
+      "range": 3.0,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 155,
+      "catalogueName": "Painstaking Slash",
+      "name": "Painstaking Slash",
+      "displayedName": "Painstaking Slash",
+      "timestampSeconds": 41.73,
+      "damage": 108.6,
+      "range": 2.9,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 156,
+      "catalogueName": "Parry Pommel Bash",
+      "name": "Parry Pommel Bash",
+      "displayedName": "Parry Pommel Bash",
+      "timestampSeconds": 65.23,
+      "damage": 181.6,
+      "range": 2.6,
+      "staminaCost": 19.5,
+      "staminaDamage": 80,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 157,
+      "catalogueName": "Parry Reverse Low Slash",
+      "name": "Parry Reverse Low Slash",
+      "displayedName": "Parry Reverse Low Slash",
+      "timestampSeconds": 20.73,
+      "damage": 151.3,
+      "range": 3.2,
+      "staminaCost": 19.5,
+      "staminaDamage": 80.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 158,
+      "catalogueName": "Parry Shove",
+      "name": "Parry Shove",
+      "displayedName": "Parry Shove",
+      "timestampSeconds": 48.23,
+      "damage": 172.0,
+      "range": 2.2,
+      "staminaCost": 18.7,
+      "staminaDamage": 70.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 19,
+        "advantage": {
+          "hit": 12,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 159,
+      "catalogueName": "Parry Slash",
+      "name": "Parry Slash",
+      "displayedName": "Parry Slash",
+      "timestampSeconds": 67.23,
+      "damage": 209.5,
+      "range": 2.4,
+      "staminaCost": 23.0,
+      "staminaDamage": 100,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 24,
+        "advantage": {
+          "hit": 13,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 160,
+      "catalogueName": "Poke Thrust",
+      "name": "Poke Thrust",
+      "displayedName": "Poke Thrust",
+      "timestampSeconds": 55.23,
+      "damage": 75.3,
+      "range": 2.5,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 161,
+      "catalogueName": "Pommel Bash",
+      "name": "Pommel Bash",
+      "displayedName": "Pommel Bash",
+      "timestampSeconds": 24.23,
+      "damage": 112.0,
+      "range": 1.8,
+      "staminaCost": 17.8,
+      "staminaDamage": 110.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 10
+        }
+      }
+    },
+    {
+      "id": 162,
+      "catalogueName": "Puropera Cut",
+      "name": "Puropera Cut",
+      "displayedName": "Puropera Cut",
+      "timestampSeconds": 50.23,
+      "damage": 181.6,
+      "range": 3.1,
+      "staminaCost": 20.4,
+      "staminaDamage": 85.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 163,
+      "catalogueName": "Ram Thrust",
+      "name": "Ram Thrust",
+      "displayedName": "Ram Thrust",
+      "timestampSeconds": 53.23,
+      "damage": 62.8,
+      "range": 3.0,
+      "staminaCost": 13.4,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 6,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 164,
+      "catalogueName": "Reverse Feet Thrust",
+      "name": "Reverse Feet Thrust",
+      "displayedName": "Reverse Feet Thrust",
+      "timestampSeconds": 22.23,
+      "damage": 124.7,
+      "range": 2.7,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 12,
+          "guard": 2
+        }
+      }
+    },
+    {
+      "id": 165,
+      "catalogueName": "Reverse Hips Slash",
+      "name": "Reverse Hips Slash",
+      "displayedName": "Reverse Hips Slash",
+      "timestampSeconds": 43.23,
+      "damage": 92.8,
+      "range": 2.7,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 166,
+      "catalogueName": "Reverse One Handed Slash",
+      "name": "Reverse One Handed Slash",
+      "displayedName": "Reverse One Handed Slash",
+      "timestampSeconds": 9.23,
+      "damage": 104.4,
+      "range": 2.5,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 167,
+      "catalogueName": "Reverse Rising Slash",
+      "name": "Reverse Rising Slash",
+      "displayedName": "Reverse Rising Slash",
+      "timestampSeconds": 10.73,
+      "damage": 104.4,
+      "range": 2.6,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 168,
+      "catalogueName": "Reverse Rising Thrust",
+      "name": "Reverse Rising Thrust",
+      "displayedName": "Reverse Rising Thrust",
+      "timestampSeconds": 63.73,
+      "damage": 130,
+      "range": 3.0,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 169,
+      "catalogueName": "Reverse Sharp Slash",
+      "name": "Reverse Sharp Slash",
+      "displayedName": "Reverse Sharp Slash",
+      "timestampSeconds": 29.23,
+      "damage": 184.6,
+      "range": 3.1,
+      "staminaCost": 21.3,
+      "staminaDamage": 90.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 13,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 170,
+      "catalogueName": "Reverse Twist Slash",
+      "name": "Reverse Twist Slash",
+      "displayedName": "Reverse Twist Slash",
+      "timestampSeconds": 43.73,
+      "damage": 80.2,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 40.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 6,
+          "guard": 6
+        }
+      }
+    },
+    {
+      "id": 171,
+      "catalogueName": "Rising Double Hand",
+      "name": "Rising Double Hand",
+      "displayedName": "Rising Double Hand",
+      "timestampSeconds": 75.73,
+      "damage": 90.6,
+      "range": 2.4,
+      "staminaCost": 16.9,
+      "staminaDamage": 90.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 9,
+          "guard": 9
+        }
+      }
+    },
+    {
+      "id": 172,
+      "catalogueName": "Rising Slash",
+      "name": "Rising Slash",
+      "displayedName": "Rising Slash",
+      "timestampSeconds": 1.23,
+      "damage": 81.3,
+      "range": 2.5,
+      "staminaCost": 12.6,
+      "staminaDamage": 15,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 173,
+      "catalogueName": "Rising Spin Slash",
+      "name": "Rising Spin Slash",
+      "displayedName": "Rising Spin Slash",
+      "timestampSeconds": 77.23,
+      "damage": 127.0,
+      "range": 3.2,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 12,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 174,
+      "catalogueName": "Seven Star Thrust",
+      "name": "Seven Star Thrust",
+      "displayedName": "Seven Star Thrust",
+      "timestampSeconds": 66.73,
+      "damage": 193.3,
+      "range": 2.6,
+      "staminaCost": 21.3,
+      "staminaDamage": 90.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 22,
+        "advantage": {
+          "hit": 14,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 175,
+      "catalogueName": "Shapu Furiko",
+      "name": "Shapu Furiko",
+      "displayedName": "Shapu Furiko",
+      "timestampSeconds": 58.23,
+      "damage": 99.6,
+      "range": 2.3,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 9,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 176,
+      "catalogueName": "Shifting Thrust",
+      "name": "Shifting Thrust",
+      "displayedName": "Shifting Thrust",
+      "timestampSeconds": 52.73,
+      "damage": 64.3,
+      "range": 3.0,
+      "staminaCost": 12.6,
+      "staminaDamage": 15.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      },
+      "historicalTimings": {
+        "id": 176,
+        "name": "Shifting Thrust",
+        "sourceName": "Shifting Thrust",
+        "sheet": "Absolver + Sword from Goji",
+        "row": 5,
+        "measurements": {
+          "fps": 60,
+          "startup": 24.0,
+          "feintPoint": 13.0,
+          "feintToImpact": 11.0
+        }
+      },
+      "identityVerification": "Matched to the existing stable record using the video starting quadrant and style badge, with the catalogue stance and hit direction retained."
+    },
+    {
+      "id": 177,
+      "catalogueName": "Sickle Slash",
+      "name": "Sickle Slash",
+      "displayedName": "Sickle Slash",
+      "timestampSeconds": 16.73,
+      "damage": 118.3,
+      "range": 2.5,
+      "staminaCost": 16.0,
+      "staminaDamage": 50.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 178,
+      "catalogueName": "Side Thrust",
+      "name": "Side Thrust",
+      "displayedName": "Side Thrust",
+      "timestampSeconds": 56.23,
+      "damage": 87.9,
+      "range": 2.4,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 179,
+      "catalogueName": "Side Wind Thrust",
+      "name": "Side Wind Thrust",
+      "displayedName": "Side Wind Thrust",
+      "timestampSeconds": 47.23,
+      "damage": 182.9,
+      "range": 2.5,
+      "staminaCost": 22.5,
+      "staminaDamage": 85,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 180,
+      "catalogueName": "Slip Slash",
+      "name": "Slip Slash",
+      "displayedName": "Slip Slash",
+      "timestampSeconds": 44.23,
+      "damage": 101.3,
+      "range": 2.8,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 181,
+      "catalogueName": "Spiral Slash",
+      "name": "Spiral Slash",
+      "displayedName": "Spiral Slash",
+      "timestampSeconds": 64.73,
+      "damage": 142.6,
+      "range": 2.3,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 182,
+      "catalogueName": "Spoon Slash",
+      "name": "Spoon Slash",
+      "displayedName": "Spoon Slash",
+      "timestampSeconds": 19.23,
+      "damage": 115.8,
+      "range": 3.2,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 12,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 183,
+      "catalogueName": "Stumble Slash",
+      "name": "Stumble Slash",
+      "displayedName": "Stumble Slash",
+      "timestampSeconds": 66.23,
+      "damage": 169.3,
+      "range": 3.7,
+      "staminaCost": 20.4,
+      "staminaDamage": 85.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 184,
+      "catalogueName": "Swirl Slash",
+      "name": "Swirl Slash",
+      "displayedName": "Swirl Slash",
+      "timestampSeconds": 26.73,
+      "damage": 123.3,
+      "range": 2.9,
+      "staminaCost": 20.4,
+      "staminaDamage": 120.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 21,
+        "advantage": {
+          "hit": 13,
+          "guard": 13
+        }
+      }
+    },
+    {
+      "id": 185,
+      "catalogueName": "Tei-nami",
+      "name": "Tei-nami",
+      "displayedName": "Tei-nami",
+      "timestampSeconds": 32.23,
+      "damage": 71.2,
+      "range": 2.1,
+      "staminaCost": 12.6,
+      "staminaDamage": 25.0,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 12,
+        "advantage": {
+          "hit": 6,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 186,
+      "catalogueName": "Tendon Slash",
+      "name": "Tendon Slash",
+      "displayedName": "Tendon Slash",
+      "timestampSeconds": 18.23,
+      "damage": 116.6,
+      "range": 3.0,
+      "staminaCost": 16.0,
+      "staminaDamage": 50.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 16,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 187,
+      "catalogueName": "Thigh Slash",
+      "name": "Thigh Slash",
+      "displayedName": "Thigh Slash",
+      "timestampSeconds": 71.73,
+      "damage": 83.8,
+      "range": 2.6,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "horizontal",
+      "height": "low",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 188,
+      "catalogueName": "Thunder Slash",
+      "name": "Thunder Slash",
+      "displayedName": "Thunder Slash",
+      "timestampSeconds": 80.23,
+      "damage": 194.8,
+      "range": 3.4,
+      "staminaCost": 22.2,
+      "staminaDamage": 95.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 23,
+        "advantage": {
+          "hit": 14,
+          "guard": 5
+        }
+      }
+    },
+    {
+      "id": 189,
+      "catalogueName": "Toreador Slash",
+      "name": "Toreador Slash",
+      "displayedName": "Toreador Slash",
+      "timestampSeconds": 12.23,
+      "damage": 93.0,
+      "range": 2.0,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 8,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 190,
+      "catalogueName": "Twist Hips Slash",
+      "name": "Twist Hips Slash",
+      "displayedName": "Twist Hips Slash",
+      "timestampSeconds": 77.73,
+      "damage": 171.8,
+      "range": 2.6,
+      "staminaCost": 19.5,
+      "staminaDamage": 80.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 20,
+        "advantage": {
+          "hit": 13,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 191,
+      "catalogueName": "Typhoon Slash",
+      "name": "Typhoon Slash",
+      "displayedName": "Typhoon Slash",
+      "timestampSeconds": 38.73,
+      "damage": 87.3,
+      "range": 2.4,
+      "staminaCost": 13.4,
+      "staminaDamage": 30.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 192,
+      "catalogueName": "Up Slash",
+      "name": "Up Slash",
+      "displayedName": "Up Slash",
+      "timestampSeconds": 13.73,
+      "damage": 109.4,
+      "range": 1.8,
+      "staminaCost": 14.3,
+      "staminaDamage": 30.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 14,
+        "advantage": {
+          "hit": 9,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 193,
+      "catalogueName": "Vertical Slash",
+      "name": "Vertical Slash",
+      "displayedName": "Vertical Slash",
+      "timestampSeconds": 73.73,
+      "damage": 134.0,
+      "range": 2.6,
+      "staminaCost": 16.9,
+      "staminaDamage": 55.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 12,
+          "guard": -1
+        }
+      }
+    },
+    {
+      "id": 194,
+      "catalogueName": "Whirl Slash",
+      "name": "Whirl Slash",
+      "displayedName": "Whirl Slash",
+      "timestampSeconds": 46.73,
+      "damage": 133.2,
+      "range": 2.8,
+      "staminaCost": 17.8,
+      "staminaDamage": 60.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 18,
+        "advantage": {
+          "hit": 10,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 195,
+      "catalogueName": "Wide Slash",
+      "name": "Wide Slash",
+      "displayedName": "Wide Slash",
+      "timestampSeconds": 60.73,
+      "damage": 103.0,
+      "range": 2.8,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    },
+    {
+      "id": 196,
+      "catalogueName": "Woosh Slash",
+      "name": "Woosh Slash",
+      "displayedName": "Woosh Slash",
+      "timestampSeconds": 70.23,
+      "damage": 83.5,
+      "range": 2.5,
+      "staminaCost": 13.4,
+      "staminaDamage": 20.0,
+      "type": "horizontal",
+      "height": "high",
+      "frames": {
+        "startup": 13,
+        "advantage": {
+          "hit": 7,
+          "guard": 3
+        }
+      }
+    },
+    {
+      "id": 197,
+      "catalogueName": "Wrist Roll Slash",
+      "name": "Wrist Roll Slash",
+      "displayedName": "Wrist Roll Slash",
+      "timestampSeconds": 61.23,
+      "damage": 103.0,
+      "range": 2.7,
+      "staminaCost": 15.2,
+      "staminaDamage": 40.0,
+      "type": "thrust",
+      "height": "mid",
+      "frames": {
+        "startup": 15,
+        "advantage": {
+          "hit": 9,
+          "guard": 4
+        }
+      }
+    }
+  ],
+  "unmappedMoves": [
+    {
+      "name": "Back Thrust",
+      "displayedName": "Back Thrust",
+      "timestampSeconds": 75.23,
+      "damage": 112.3,
+      "range": 2.8,
+      "staminaCost": 16.9,
+      "staminaDamage": 70.0,
+      "type": "thrust",
+      "height": "low",
+      "frames": {
+        "startup": 17,
+        "advantage": {
+          "hit": 7,
+          "guard": 7
+        }
+      },
+      "observedStartingStance": "BACK_LEFT",
+      "reason": "Not present in the original sword catalogue. The video shows its starting group and numeric stats but does not show its ending stance or hit direction. Retain this observation until those mechanics can be verified; do not invent a playable transition."
+    }
+  ]
+}

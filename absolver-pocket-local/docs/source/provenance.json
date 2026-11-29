@@ -1,0 +1,16 @@
+{
+  "retrievedAt": "2026-09-25T07:01:46.587063+00:00",
+  "source": "https://absolver.dev",
+  "api": [
+    "https://api.absolver.dev/barehands.json",
+    "https://api.absolver.dev/sword.json"
+  ],
+  "repository": "https://github.com/Morklympious/absolver-deck-editor",
+  "repositoryCommit": "6b41381007db52afcafa1cbf2059d0ed988ed711",
+  "recordCount": 197,
+  "uniqueNames": 194,
+  "sha256": {
+    "barehands": "96c25705f9f79163a4b8a1632d7fa041d3b882d8a335bc77fa5a52673aa28fbc",
+    "sword": "0cd8bb6bf90301152126e78cb4927c3bdcb22b18f25a3f87168ac639ac425565"
+  }
+}
