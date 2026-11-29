@@ -102,7 +102,7 @@ function WebOfflineStatus({visible,open:controlledOpen,onOpenChange}:{visible:bo
     {status==='error'&&<button className="primary-button" disabled={!online} onClick={()=>setRetry(n=>n+1)}><RefreshCw size={17}/>{online?'Retry now':'Connect to resume download'}</button>}
     {failedFile&&<details className="download-details"><summary>Download details</summary><p>{failedFile}</p></details>}
     {!installed&&<details className="install-help"><summary>Add to your home screen</summary><p>{iphone?'In Safari, tap Share → Add to Home Screen. Enable Open as Web App if shown, then tap Add.':'On iPhone, use Safari → Share → Add to Home Screen. On Android, use Chrome → menu → Add to home screen → Install.'}</p><p>Open the installed app once while connected and wait for “Ready offline”.</p></details>}
-    <p className="muted small">Decks, notes and folders stay only on this device. Export a backup to Files regularly; this edition has no account or cloud sync.</p>
+    <p className="muted small">Decks, notes and folders save on this device. Sync decks transfers saved changes through Google Drive when connected. Export a backup to Files regularly.</p>
     <DialogClose asChild><button className="secondary-button">Back to deck builder</button></DialogClose>
   </DialogContent></Dialog></>;
 }

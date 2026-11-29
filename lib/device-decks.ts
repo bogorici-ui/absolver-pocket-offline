@@ -11,7 +11,7 @@ export function newDeviceId(){
 export function readDeviceDecks():Deck[]{
  const list=JSON.parse(localStorage.getItem(DEVICE_KEY)??'[]');
  if(!Array.isArray(list))throw new Error('Could not read the decks on this device. Keep a backup before clearing app data.');
- return list.map(d=>({...validateDeck(d),deviceId:d.deviceId,createdAt:normalizeCreatedAt(d.createdAt),updatedAt:normalizeCreatedAt(d.updatedAt),localVersion:d.localVersion??0,pendingSync:false}));
+ return list.map(d=>({...validateDeck(d),deviceId:d.deviceId,createdAt:normalizeCreatedAt(d.createdAt),updatedAt:normalizeCreatedAt(d.updatedAt),localVersion:d.localVersion??0,syncRevision:typeof d.syncRevision==='string'?d.syncRevision:undefined,pendingSync:false}));
 }
 function writeAll(decks:Deck[]){
  const serialized=JSON.stringify(decks);if(localStorage.getItem(DEVICE_KEY)===serialized)return;
@@ -19,9 +19,13 @@ function writeAll(decks:Deck[]){
  window.dispatchEvent(new Event(DEVICE_EVENT));
 }
 export function saveOnDevice(deck:Deck,asCopy=false):Deck{
- const all=readDeviceDecks(),previous=!asCopy?all.find(d=>deck.deviceId&&d.deviceId===deck.deviceId):undefined;
+ const all=readDeviceDecks();
+ let previous=!asCopy?all.find(d=>deck.deviceId&&d.deviceId===deck.deviceId):undefined;
+ if(!asCopy&&deck.deviceId&&(!previous||(((previous.syncRevision&&previous.syncRevision!==deck.syncRevision)||(deck.updatedAt&&previous.updatedAt!==deck.updatedAt))&&JSON.stringify(validateDeck(previous))!==JSON.stringify(validateDeck(deck))))){
+  asCopy=true;previous=undefined;deck={...deck,name:deck.name.slice(0,64)+' (conflict copy)'};
+ }
  const now=new Date(Math.max(Date.now(),Date.parse(previous?.updatedAt??'')+1||0)).toISOString();
- const next:Deck={...validateDeck(deck),deviceId:previous?.deviceId??(!asCopy?deck.deviceId:undefined)??newDeviceId(),createdAt:asCopy?now:normalizeCreatedAt(previous?.createdAt)??normalizeCreatedAt(deck.createdAt)??now,updatedAt:now,localVersion:(previous?.localVersion??0)+1,pendingSync:false};
+ const next:Deck={...validateDeck(deck),deviceId:previous?.deviceId??(!asCopy?deck.deviceId:undefined)??newDeviceId(),createdAt:asCopy?now:normalizeCreatedAt(previous?.createdAt)??normalizeCreatedAt(deck.createdAt)??now,updatedAt:now,localVersion:(previous?.localVersion??0)+1,syncRevision:newDeviceId(),pendingSync:false};
  writeAll([...all.filter(d=>d.deviceId!==next.deviceId),next]);return next;
 }
 export function deleteOnDevice(deck:Deck){

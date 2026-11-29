@@ -55,19 +55,19 @@ try {
  for(const category of categories)notes.savePersonalGuideline(category,rich.encodeGuideline([{tag:'p',children:[{tag:'strong',children:[`${category} rich notes`]}]}]));
  const backup=backups.createDeckBackup(),parsed=backups.parseDeckBackup(JSON.stringify(backup));
  assert.equal(parsed.decks.length,4);assert.equal(parsed.folders.length,2);assert.equal(parsed.variations.length,2);assert.equal(parsed.guidelines.length,6);
- assert(!JSON.stringify(backup).includes('pendingSync'));assert(!JSON.stringify(backup).includes('deviceId'));
+ assert(!JSON.stringify(backup).includes('pendingSync'));assert(!JSON.stringify(backup).includes('deviceId'));assert(backup.sync,'Backups preserve stable identities in their sync history');
  const savedStorage=new Map(localStorage.data);
  // Simulate a fresh app install and a JSON transfer to the other device.
- localStorage.clear();assert.equal(backups.importDeckBackup(parsed),4);
+ localStorage.clear();assert.equal(backups.importDeckBackup(parsed).added,4);
  assert.deepEqual(device.readDeviceDecks().map(d=>[d.name,d.notes]).sort(),expected.sort());
  assert.equal(Object.keys(folders.readFolderCollection().variations).length,2);
  assert.deepEqual(Object.fromEntries(Object.entries(notes.readPersonalGuidelines()).map(([key,n])=>[key,n.body])),Object.fromEntries(backup.guidelines.map(n=>[n.category,n.body])));
- const oldBackup={...backup};delete oldBackup.guidelines;
+ const oldBackup={...backup,version:1};delete oldBackup.guidelines;delete oldBackup.sync;
  const beforeOldNotes=localStorage.getItem(notes.GUIDELINES_KEY);
  backups.importDeckBackup(oldBackup);assert.equal(localStorage.getItem(notes.GUIDELINES_KEY),beforeOldNotes);
  // A failed collection import must put all three stores back as they were.
  const beforeFailure=new Map(localStorage.data);localStorage.failKey=folders.FOLDER_KEY;
- assert.throws(()=>backups.importDeckBackup(parsed),/storage/);
+ assert.throws(()=>backups.importDeckBackup(parsed,true),/storage/);
  assert.deepEqual(localStorage.data,beforeFailure);
  // Delete a parent: its surviving variation and notes are retained, unlinked.
  localStorage.data=new Map(savedStorage);

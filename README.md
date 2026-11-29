@@ -1,20 +1,22 @@
 # Absolver Pocket Offline — start here
 
-This is a separate, local-only edition of Absolver Pocket for Coovlen. It includes editable source code and a ready-built `docs/` folder. You do not need Node.js, Xcode, an Apple Developer membership, or a paid GitHub plan for the setup below.
+This is the offline-capable edition of Absolver Pocket for Coovlen, with optional private Google Drive sync. It includes editable source code and a ready-built `docs/` folder. You do not need Node.js, Xcode, an Apple Developer membership, or a paid GitHub plan for the setup below.
 
 The iPhone version is a **Home Screen web app (PWA)**, not a signed `.ipa` or an App Store app. GitHub Pages supplies the installation/update files. Once the installed app says **Ready offline**, deck building and saving work without internet. Opening the ZIP directly in the iPhone Files app will not install it.
 
 ## What is included
 
 - Standard and Plus builders, move data and pictures, filters, notes, folders, and linked variations.
-- Local saves and manual JSON backup export/import.
+- Local saves and version-2 JSON backups that merge matching decks without repeatedly duplicating them.
+- Conflict copies, deletion history, and explicit restore-as-new-copies recovery.
+- Optional Google Drive sync, pending the one-time owner configuration below.
 - Personal guidelines stored on the device.
 - Offline installation and an app update button.
 - Original credits and source license notices.
 
-There is no account login, shared deck database, automatic deck sync, or online suggestion submission in this edition. A PC and an iPhone will have independent collections. App-file downloads and updates are still network requests; your saved decks are not uploaded. No personal decks or account credentials are included in this ZIP.
+Offline editing does not require an account. Google Drive sync is implemented but **not active until its Google client ID is configured**; see [GOOGLE_SYNC_SETUP.md](GOOGLE_SYNC_SETUP.md). Once activated, connect the same Google account and press Sync now on each device to send and receive saved changes. App updates remain separate from deck sync. No personal decks or account credentials are included in this repository.
 
-Your existing live synced app has not been replaced. This package is a snapshot of that program's source (Site version 88, source commit `2dcad76c5bb65378a1a7160d5a9c8a80245699d7`), converted to local-only use. Future changes to the original app do not automatically appear here.
+Your existing live synced app has not been replaced. This package is a snapshot of that program's source (Site version 88, source commit `2dcad76c5bb65378a1a7160d5a9c8a80245699d7`), adapted for offline use and optional Google Drive sync. Future changes to the original app do not automatically appear here.
 
 ## 1. Put the program on GitHub — use your PC
 
@@ -60,7 +62,7 @@ You only need GitHub sign-in to manage the repository; using the installed app d
 25. In the original Absolver Pocket app, make sure your desired decks are visible. Open **Saved decks → Transfer or back up your decks → Export all decks**.
 26. Save the exported JSON file to Files on your iPhone, or transfer it from your PC using a method you normally use.
 27. Launch the new **Absolver Local** Home Screen app. Open **Saved decks → Transfer or back up your decks → Import backup** and select that JSON file. Review and confirm the import.
-28. Check your deck names, notes, folders, variations, and both game editions. Importing creates local copies; it does not move or delete the originals. Re-importing the same backup creates more copies, so import it once.
+28. Check your deck names, notes, folders, variations, and both game editions. Use **Merge backup** to update matching decks. New backups preserve identity and edit history; repeated imports do not add duplicates, stale changes cannot replace newer edits, and conflicting deck edits are kept as copies. Newer saved deletions also apply. For older backups, only exact-content matches can be recognized safely; different decks are added. Use **Restore as new copies** only when you deliberately want independent recovery copies.
 
 Older backups from the original app may not include personal Guidelines notes. Copy those notes separately into the new app if needed. Full backups created by this offline edition include them.
 
@@ -80,12 +82,14 @@ Import into the Home Screen app itself. Do not assume an ordinary Safari tab and
 - **404 or blank page:** verify main + /docs, confirm `docs/index.html` exists, wait for deployment, then use the exact Pages URL ending in `/`.
 - **Offline download paused:** reconnect, keep the installed app open, and press Retry now in Offline setup. Make sure the phone has free storage.
 - **Decks are missing in the new edition:** it intentionally starts empty. Import a backup into the new Home Screen app. Your old live app is a separate installation.
-- **Phone and PC differ:** this edition has no sync. Use export/import only when you deliberately want a copy on another device.
+- **Phone and PC differ:** after Google setup, connect the same account and sync on the device you edited, then on the other device. Until setup is complete, export a new-format backup and choose Merge backup on the other device. Save your draft before either action.
 
 ## Source files and rebuilding — optional, for later edits
 
 - `app/`, `components/`, `hooks/`, `lib/`: the interface, calculations and local storage code.
-- `public/`: packaged artwork, icons, and reference data.
+- `public/`: packaged artwork, icons, reference data and privacy page.
+- `lib/google-sync-config.json`: public OAuth client ID configuration (no secret).
+- `lib/collection-sync.ts`, `lib/local-sync.ts`, `lib/google-drive-sync.ts`: merge history, safe local application and private Drive transport.
 - `scripts/build.mjs` and `scripts/service-worker.js`: static build and offline caching.
 - `docs/`: the ready-to-publish app. It is intentionally committed to GitHub.
 - `package.json` and `package-lock.json`: reproducible development dependencies.
@@ -111,4 +115,4 @@ Commit the changed source and regenerated `docs` folder, then push. Do not uploa
 - iPhone Home Screen apps: https://support.apple.com/guide/iphone/open-as-web-app-iphea86e5236/ios
 - WebKit storage behavior: https://webkit.org/blog/14403/updates-to-storage-policy/
 
-Prepared November 28, 2026 (Pacific time). The software has automated build/storage/offline checks; physical iPhone testing remains your final installation check.
+Updated November 29, 2026 (Pacific time), release 1.1.0. The software has automated build/storage/offline checks; physical iPhone testing remains your final installation check.

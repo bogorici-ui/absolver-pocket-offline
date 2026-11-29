@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Absolver Pocket Offline",
   "short_name": "Absolver Local",
-  "description": "Build and save decks locally. No account or cloud sync.",
+  "description": "Build and save decks offline, merge backups, and optionally sync through Google Drive.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

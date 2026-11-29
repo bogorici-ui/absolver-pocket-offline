@@ -235,7 +235,7 @@ export const isMoveAvailable=(move:Move,ruleset:Ruleset='standard',weapon?:Weapo
 // Keep IDs stable for saved decks and shared links; filter only the selectable list.
 export const availableMovesFor=(ruleset:Ruleset='standard',weapon?:Weapon)=>movesFor(ruleset).filter(move=>(!weapon||!!move.stance[weapon])&&isMoveAvailable(move,ruleset,weapon));
 export const MAX_DECK_NOTES=4000;
-export interface Deck { ruleset?:Ruleset; id?:string; name:string; notes?:string; weapon:Weapon; slots:(number|null)[]; revision?:number; createdAt?:string; updatedAt?:string; deviceId?:string; pendingSync?:boolean; localVersion?:number; deleted?:boolean }
+export interface Deck { ruleset?:Ruleset; id?:string; name:string; notes?:string; weapon:Weapon; slots:(number|null)[]; revision?:number; createdAt?:string; updatedAt?:string; deviceId?:string; pendingSync?:boolean; localVersion?:number; syncRevision?:string; deleted?:boolean }
 export function normalizeCreatedAt(value:unknown):string|undefined {
   if(typeof value!=='string'||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z$/.test(value))return undefined;
   const time=Date.parse(value);return Number.isFinite(time)?new Date(time).toISOString():undefined;
